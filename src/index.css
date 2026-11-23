@@ -339,6 +339,17 @@ button:focus-visible {
     }
 }
 
+/* Header avatar (feature 031): subtle tilt + scale on hover, motion only under no-preference. */
+@media (prefers-reduced-motion: no-preference) {
+    .header-avatar {
+        transition: transform 300ms ease-out;
+    }
+
+    .header-avatar:hover {
+        transform: rotate(-6deg) scale(1.08);
+    }
+}
+
 @keyframes avatar-float {
     0%,
     100% {

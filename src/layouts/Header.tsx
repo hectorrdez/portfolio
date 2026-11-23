@@ -11,9 +11,16 @@ export default function Header() {
         <a
           href="#home"
           aria-label="Héctor Rodríguez Tovar - Inicio"
-          className="flex items-center gap-3 shrink-0"
+          className="flex items-center gap-3 shrink-0 min-h-11 min-w-11"
         >
-          <span className="px-2 py-1 bg-surface-container-high rounded-lg text-primary font-mono text-code-sm uppercase tracking-wider">
+          <img
+            src="/avatar-96.webp"
+            width={96}
+            height={96}
+            alt=""
+            className="header-avatar size-10 shrink-0 rounded-full ring-2 ring-primary/40 object-cover"
+          />
+          <span className="hidden sm:inline-block px-2 py-1 bg-surface-container-high rounded-lg text-primary font-mono text-code-sm uppercase tracking-wider">
             HRT // QA
           </span>
           <span className="hidden md:inline-block text-headline-sm text-on-surface">
