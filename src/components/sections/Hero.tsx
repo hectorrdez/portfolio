@@ -91,7 +91,18 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="lg:col-span-4 flex flex-col gap-4 w-full">
+          <div className="max-lg:contents lg:col-span-4 flex flex-col gap-4 w-full">
+            <div className="avatar-float order-first mx-auto size-40 lg:size-56">
+              <div className="avatar-ring" aria-hidden />
+              <img
+                src="/avatar-512.webp"
+                width={512}
+                height={512}
+                alt="Ilustración de Héctor Rodríguez Tovar: hombre con gafas, barba y sudadera negra"
+                fetchPriority="high"
+                className="avatar-tilt rounded-full"
+              />
+            </div>
             <div className="rounded-xl bg-surface-container p-4 flex flex-col gap-2">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-code-sm uppercase tracking-wider text-outline">

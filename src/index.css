@@ -298,6 +298,66 @@ button:focus-visible {
     opacity: var(--decor-opacity);
 }
 
+/* Hero avatar (feature 030). Sizing is in the markup (size-40 / lg:size-56).
+   Ring = rotating conic gradient behind the image; the image is inset so the
+   gradient shows as a thin ring. All motion lives under no-preference. */
+.avatar-ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background: conic-gradient(
+        from 0deg,
+        var(--color-primary),
+        var(--color-secondary),
+        var(--color-primary)
+    );
+}
+
+.avatar-tilt {
+    position: absolute;
+    inset: 0.3rem;
+    width: calc(100% - 0.6rem);
+    height: calc(100% - 0.6rem);
+    object-fit: cover;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .avatar-float {
+        animation: avatar-float 6s ease-in-out infinite;
+    }
+
+    .avatar-ring {
+        animation: avatar-ring 12s linear infinite;
+    }
+
+    .avatar-tilt {
+        transition: transform 300ms ease-out;
+    }
+
+    .avatar-tilt:hover {
+        transform: rotate(-3deg) scale(1.04);
+    }
+}
+
+@keyframes avatar-float {
+    0%,
+    100% {
+        transform: translateY(-8px);
+    }
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+@keyframes avatar-ring {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .bg-decor__blob {
         transform: none;
