@@ -32,4 +32,4 @@ id|slug|state|role|commit|commit_url
 028|cv-download-update|ENDED|frontend|87f3a80|https://github.com/hectorrdez/portfolio/commit/87f3a80
 029|seo-og-meta|ENDED|frontend|cbc4dc8|https://github.com/hectorrdez/portfolio/commit/cbc4dc8
 030|avatar-hero|ENDED|frontend|789a042|https://github.com/hectorrdez/portfolio/commit/789a042
-031|avatar-header|ENDED|frontend||
+031|avatar-header|ENDED|frontend|851b22e|https://github.com/hectorrdez/portfolio/commit/851b22e
