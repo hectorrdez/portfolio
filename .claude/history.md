@@ -33,8 +33,8 @@ id|slug|state|role|commit|commit_url
 029|seo-og-meta|ENDED|frontend|cbc4dc8|https://github.com/hectorrdez/portfolio/commit/cbc4dc8
 030|avatar-hero|ENDED|frontend|789a042|https://github.com/hectorrdez/portfolio/commit/789a042
 031|avatar-header|ENDED|frontend|851b22e|https://github.com/hectorrdez/portfolio/commit/851b22e
-032|projects-data-refresh|ENDED|frontend
-033|commit-history-data|PENDING|frontend
+032|projects-data-refresh|ENDED|frontend|6921e6c|https://github.com/hectorrdez/portfolio/commit/6921e6c
+033|commit-history-data|ENDED|frontend
 034|stitch-project-page-design|PENDING|frontend
 035|project-page-route|PENDING|frontend
 036|commit-history-graph|PENDING|frontend

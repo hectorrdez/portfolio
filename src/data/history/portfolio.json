@@ -1,0 +1,287 @@
+{
+  "slug": "portfolio",
+  "visibility": "public",
+  "total": 44,
+  "first": "2026-09-18",
+  "last": "2026-11-23",
+  "byDay": [
+    [
+      "2026-09-18",
+      28
+    ],
+    [
+      "2026-11-23",
+      16
+    ]
+  ],
+  "byType": {
+    "feat": 29,
+    "chore": 15
+  },
+  "commits": [
+    {
+      "date": "2026-11-23",
+      "message": "023 projects-data-github: datos tipados de proyectos con casos de estudio",
+      "hash": "04f156c",
+      "url": "https://github.com/hectorrdez/portfolio/commit/04f156caafba93685d5220c4b025b26aa33a99bb"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record feature 024 commit hash",
+      "hash": "1083ad4",
+      "url": "https://github.com/hectorrdez/portfolio/commit/1083ad4a917b68d938a088e17dbaf8598981c8d1"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record feature 023 commit hash",
+      "hash": "140ebc5",
+      "url": "https://github.com/hectorrdez/portfolio/commit/140ebc5863f4f919c460f4d078304bee94a112ae"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "025 ai-harness-section: seccion #ia con diagrama accesible",
+      "hash": "15ae026",
+      "url": "https://github.com/hectorrdez/portfolio/commit/15ae02629eabd3aad08d7db933805459b05119ee"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record 028 commit hash",
+      "hash": "20e6223",
+      "url": "https://github.com/hectorrdez/portfolio/commit/20e62232dbae01475b8474121da1c476637916dc"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record feature 022 commit hash",
+      "hash": "3d2bdb0",
+      "url": "https://github.com/hectorrdez/portfolio/commit/3d2bdb08b87a04d325bd122257a774e8ca2b6cea"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record 026/027 commit hashes",
+      "hash": "539cddf",
+      "url": "https://github.com/hectorrdez/portfolio/commit/539cddf5a85ec1a5fa621ea2db5d8c5a96abcd49"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record feature 025 commit hash",
+      "hash": "7747d46",
+      "url": "https://github.com/hectorrdez/portfolio/commit/7747d46c285706b2c8934fa953d12a3a4d912f9f"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "028 cv-download-update: CV Full-Stack con IA en PDF",
+      "hash": "87f3a80",
+      "url": "https://github.com/hectorrdez/portfolio/commit/87f3a80dd967cbbd4bcbda59752892109d264db7"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "024 projects-v3-filters: filtros por categoria y casos de estudio",
+      "hash": "8c73188",
+      "url": "https://github.com/hectorrdez/portfolio/commit/8c731881330f14be00b511750b72b55c87e8cee4"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "026 experience-v3: proyectos propios y DXC actualizado",
+      "hash": "9d37842",
+      "url": "https://github.com/hectorrdez/portfolio/commit/9d378424459868369c3a52c7b1365fe07019c0ac"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: feature 023 ENDED",
+      "hash": "bd6ec73",
+      "url": "https://github.com/hectorrdez/portfolio/commit/bd6ec73ee79de04d295687010e374a7d8164a331"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "chore: record 029 commit hash",
+      "hash": "cb3f6df",
+      "url": "https://github.com/hectorrdez/portfolio/commit/cb3f6df8059d16682d58c4bd598a5d94cb3ae324"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "029 seo-og-meta: meta tags, Open Graph, JSON-LD, robots y sitemap",
+      "hash": "cbc4dc8",
+      "url": "https://github.com/hectorrdez/portfolio/commit/cbc4dc82efa87a4b887f0a3485968537400306dd"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "027 skills-v2-ai: skills agrupadas con IA",
+      "hash": "cd52e7f",
+      "url": "https://github.com/hectorrdez/portfolio/commit/cd52e7f75c08531552592baa7073eac86fc3923c"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "022 reposition-ai-fullstack: Hero y About con posicionamiento Full-Stack con IA",
+      "hash": "e3d6579",
+      "url": "https://github.com/hectorrdez/portfolio/commit/e3d6579f6a744ffcef733432f388bb99479a73fd"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: bootstrap feature-driven dev harness",
+      "hash": "0703d23",
+      "url": "https://github.com/hectorrdez/portfolio/commit/0703d23a6387616711809c724c78e64418a791a7"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "012 design-system-v2: adopt Stitch redesign tokens (dark-first)",
+      "hash": "11dcc3d",
+      "url": "https://github.com/hectorrdez/portfolio/commit/11dcc3d7f24ebb03ebb816db1566eeda334437ed"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "006 about-section: professional summary + languages",
+      "hash": "160f7d4",
+      "url": "https://github.com/hectorrdez/portfolio/commit/160f7d463e131de294ddea59d5afab2ec9d49c60"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "013 layout-shell-v2: dev-tool header/footer + skip-link",
+      "hash": "2ac4a43",
+      "url": "https://github.com/hectorrdez/portfolio/commit/2ac4a432ced7d5491265d6e728df3746a705da60"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "002 design-tokens: Apple-style neutral palette + dark mode tokens",
+      "hash": "2ef1e4e",
+      "url": "https://github.com/hectorrdez/portfolio/commit/2ef1e4e5e5cab7049520bafc1316638a2652e440"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "015 about-v2: two-column layout with philosophy card",
+      "hash": "2f0758c",
+      "url": "https://github.com/hectorrdez/portfolio/commit/2f0758ca4af8fd76a7a97f3276bac1b36d4c8bf4"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: record feature 011 commit hash, refresh tree.md",
+      "hash": "31a401a",
+      "url": "https://github.com/hectorrdez/portfolio/commit/31a401ae5859efef575db919ee98ff3bbd883ce0"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "001 cleanup-scaffold: strip SaaS template to portfolio skeleton",
+      "hash": "455e510",
+      "url": "https://github.com/hectorrdez/portfolio/commit/455e510e47bfbf7b1ef4ca582e2e7c557624dd87"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: record feature 010 commit hash, refresh tree.md",
+      "hash": "473f40a",
+      "url": "https://github.com/hectorrdez/portfolio/commit/473f40ab24e934558b9ef82f7cff33f57cd6d666"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "003 dark-mode-toggle: persistent light/dark theme switch",
+      "hash": "47cd3c6",
+      "url": "https://github.com/hectorrdez/portfolio/commit/47cd3c6746b12913893381fb1e80d9a2e5b4a789"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "008 education-skills-section: formación + technical skills grid",
+      "hash": "5411315",
+      "url": "https://github.com/hectorrdez/portfolio/commit/541131529e428032104391f62c037a32b15b1314"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "007 experience-section: DXC Technology timeline",
+      "hash": "57277fe",
+      "url": "https://github.com/hectorrdez/portfolio/commit/57277fe1ecd51f3aaa964ed64429a73a29ef43ee"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: record feature 021 commit hash, refresh tree.md",
+      "hash": "82a2e95",
+      "url": "https://github.com/hectorrdez/portfolio/commit/82a2e950eff4083cb4e685ddb894b28d38ca18d0"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "017 education-skills-v2: grouped skill matrix",
+      "hash": "8895774",
+      "url": "https://github.com/hectorrdez/portfolio/commit/8895774881dfc08eba3b3fadeb59821fc9fd0f62"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: scaffold portfolio project (Vite + React + TS + Tailwind v4)",
+      "hash": "9b0998a",
+      "url": "https://github.com/hectorrdez/portfolio/commit/9b0998a5e5733dc2176b9250b36b97b03ea76996"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "020 accessibility-polish-v2: hash-change focus + contrast fix",
+      "hash": "a76cdc5",
+      "url": "https://github.com/hectorrdez/portfolio/commit/a76cdc5e50d5b08b6a5d6cd8e0fbeb12433393ea"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "011 projects-section: real projects from the Dokploy server",
+      "hash": "b5e255a",
+      "url": "https://github.com/hectorrdez/portfolio/commit/b5e255ab92983a95cf9183b25cc4bdc65c9c4941"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: record feature 020 commit hash, refresh tree.md",
+      "hash": "b8b5955",
+      "url": "https://github.com/hectorrdez/portfolio/commit/b8b5955fea1537f1d70ead775973be5acb50b1c9"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "005 hero-section: hero with scroll-reveal entrance and contact CTA",
+      "hash": "b9e13d3",
+      "url": "https://github.com/hectorrdez/portfolio/commit/b9e13d38ae5a40a6d8cd510694d91f5f826edd9d"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "016 experience-v2: iconed highlight grid + tech tags",
+      "hash": "be8a589",
+      "url": "https://github.com/hectorrdez/portfolio/commit/be8a589a1650452c5f57753fa076e1a7c8db6995"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "014 hero-v2: eyebrows, terminal widget and honest metric bento",
+      "hash": "c170345",
+      "url": "https://github.com/hectorrdez/portfolio/commit/c170345020cd2c78a37f9298520003af8e78bbe8"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "009 contact-section: direct contact links + CV download",
+      "hash": "c46b6f5",
+      "url": "https://github.com/hectorrdez/portfolio/commit/c46b6f5e930841226531573e26842c55206ac182"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "019 contact-v2: bento contact cards + CV bar",
+      "hash": "e9b5c96",
+      "url": "https://github.com/hectorrdez/portfolio/commit/e9b5c960f1512d685071ecda304bb78b774953de"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "010 motion-polish: reduced-motion, focus states, meta and viewport pass",
+      "hash": "eb005e6",
+      "url": "https://github.com/hectorrdez/portfolio/commit/eb005e607ada53948a21690f035ef1eb1a5627f3"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "018 projects-v2: full-bleed media cards with real tech stacks",
+      "hash": "f143ece",
+      "url": "https://github.com/hectorrdez/portfolio/commit/f143ecefa14e6a40468ef2f6cfec52670229c01b"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "021 parallax-background: reactive decor layer (scroll + hover glow)",
+      "hash": "f50edbf",
+      "url": "https://github.com/hectorrdez/portfolio/commit/f50edbf229b91e52c7c136cf7c136237cffdd8ca"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "004 layout-shell: sticky nav with scroll-spy + real footer links",
+      "hash": "f7f58d3",
+      "url": "https://github.com/hectorrdez/portfolio/commit/f7f58d3866220820466dd01e3993f08fde236855"
+    },
+    {
+      "date": "2026-09-18",
+      "message": "chore: add Dockerfile for Dokploy deployment",
+      "hash": "fb22b49",
+      "url": "https://github.com/hectorrdez/portfolio/commit/fb22b49a3807a29938b7309053cd2e7353b805c5"
+    }
+  ]
+}

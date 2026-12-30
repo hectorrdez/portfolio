@@ -1,0 +1,977 @@
+{
+  "slug": "dragon-tui",
+  "visibility": "public",
+  "total": 156,
+  "first": "2026-12-16",
+  "last": "2026-12-22",
+  "byDay": [
+    [
+      "2026-12-16",
+      105
+    ],
+    [
+      "2026-12-17",
+      26
+    ],
+    [
+      "2026-12-18",
+      12
+    ],
+    [
+      "2026-12-20",
+      9
+    ],
+    [
+      "2026-12-22",
+      4
+    ]
+  ],
+  "byType": {
+    "feat": 82,
+    "fix": 10,
+    "docs": 9,
+    "test": 2,
+    "chore": 48,
+    "refactor": 2,
+    "build": 1,
+    "other": 2
+  },
+  "commits": [
+    {
+      "date": "2026-12-22",
+      "message": "feat(enrage): distinct chat format for orchestrator-agent messages (088)",
+      "hash": "1cdd4a6",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1cdd4a66b1e3079bb88d8ef5898cfe59a6926330"
+    },
+    {
+      "date": "2026-12-22",
+      "message": "release: v0.1.0 stable (merge dev)",
+      "hash": "859dd98",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/859dd98bebf7906d2c2a83a0a9738879f1dd2951"
+    },
+    {
+      "date": "2026-12-22",
+      "message": "Merge pull request #1 from hectorrdez/dev",
+      "hash": "a44e3b7",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/a44e3b760de1d17f42d5c0779967c1612b53f3e5"
+    },
+    {
+      "date": "2026-12-22",
+      "message": "feat(usage): usage bar always visible, old data marked, stream and Codex fallback sources (089)",
+      "hash": "e43a3e5",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e43a3e559c780c136a61ef1b566b87aa7df027cc"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(usage): white cap marker on usage bar from usage-limit.json (081)",
+      "hash": "1b70bf8",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1b70bf8a3861c46cef816c030365340accbd2e74"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(enrage): open feature md in viewer with live refresh and refiner label (079)",
+      "hash": "29ee712",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/29ee71242eeff2e3292cde376c44fcc06d61a6e6"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(chat): narrator plugin toggle in settings and chat header, Alt+M (084)",
+      "hash": "4af2f14",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/4af2f14b4458aa7721bd49af8ca54f5095d4900f"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(chat): scroll-to-bottom button that re-follows the conversation (082)",
+      "hash": "8303871",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/830387101afe746ae05e309c0e1d926b405c46c4"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(enrage): orchestrator patrol rounds to close or launch agents (086)",
+      "hash": "8737ffb",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8737ffb0f221f083a5ad430c39a72149e1e7f537"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(enrage): agents ask the orchestrator, complex doubts escalate to the user (085)",
+      "hash": "99521a5",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/99521a585495d60aa3fb61f30006b0cf5bd0a3f3"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(enrage): auto-clear agent context via handoff and fresh session (087)",
+      "hash": "bca8557",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/bca85576965494f5b1ec4ccf972efed34137bc47"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(enrage): viewer drops closed agent tabs except the open one (083)",
+      "hash": "d22d230",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d22d23027cefa61bad6968e17374e8862406df00"
+    },
+    {
+      "date": "2026-12-20",
+      "message": "feat(usage): show subscription usage bar per agent incl. orchestrator (080)",
+      "hash": "e00e950",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e00e950f7b5cb4da546585850ae8f42827eddf25"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "fix(enrage): scroll pipeline card columns with wheel and keyboard (074)",
+      "hash": "2ee3787",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2ee3787a2c75497bce2a2f4cdaf7bbc969842b8c"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(input): bracketed paste in every text input (070)",
+      "hash": "5c32034",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/5c3203422412ced3842f71c62540b6ec0ef4f121"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(chat): polish answers - separators, code frames, tables, tool groups, folding, turn footer, thinking row (069)",
+      "hash": "7252f7f",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/7252f7f9b2eb277547da93f5df149f28ce886940"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(enrage): give the session most of the agent viewer, compact tool details (075)",
+      "hash": "7b1aaed",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/7b1aaed5ca34828e8c026e4d0d35d441104b7a05"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(chat): unify normal, orchestrator and session chat render; add Chat settings (067)",
+      "hash": "7f5d7d4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/7f5d7d4623b0716307e0bd037491a08ba3a14f2a"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(enrage): team registry context and tell command between role sessions (077)",
+      "hash": "9095256",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9095256bb8747060451927c09a451365131b61d7"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "fix(enrage): hide empty reasoning panel and skip blank thinking events (076)",
+      "hash": "9af0648",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9af064893a4d3b1c5a958593711a0d054ef9f321"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(queue): queue panel with edit, reorder, delete and send-now in all chats (072)",
+      "hash": "9fd2038",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9fd2038da2b5b594d014b9534bc3f3330c522a63"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(queue): shared message queue for chats and Enrage with persistence and settings (071)",
+      "hash": "b7e77fa",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/b7e77faa8727f13da8d070114a77d68cd018e9f8"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(settings): scrolling Ajustes with Chat subsections (073)",
+      "hash": "b84484b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/b84484b0ca9a2d22467e252642204dc6f8379cb4"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(enrage): open orchestrator root folders by loading every repo's harness (078)",
+      "hash": "d70a35b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d70a35b99e33e550bbdd0dd09d54ac758dc6c7c7"
+    },
+    {
+      "date": "2026-12-18",
+      "message": "feat(chat): same bordered multi-line input in Enrage chats; input options in Ajustes (068)",
+      "hash": "fe5af0a",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fe5af0acd72f42b4b1844755ba7a69f038f1bd27"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "refactor(roles): remove unused delegation and refinement routers (058)",
+      "hash": "01d5562",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/01d556203bfdbebf7da05291cd4f77bc1006e5a8"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "docs(readme): sync README with the code (061)",
+      "hash": "04fe8a8",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/04fe8a8a52930f8b37bf2727013b6934158018b9"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "fix(enrage): wrap the empty viewer hint; refresh Enrage screenshot",
+      "hash": "0fdb74e",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/0fdb74e78321fb90ce9770cf3f77d21fa7ed2a58"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "build(release): add package.ps1 to build the Windows release zip",
+      "hash": "263d831",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/263d8318011964a2be1ac0bdeebd386e7d6655ab"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "docs(readme): fix table cell",
+      "hash": "2ac712b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2ac712bcdcf65e44edf652502861d1d3a3a848cb"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "docs(readme): document @ files, / everywhere, AltGr and Markdown (062-066)",
+      "hash": "3cc08a9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3cc08a975d3f6b7c5ddbf4665b07ef011adb27ff"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "fix(input): AltGr characters insert in text inputs (062)",
+      "hash": "434d9db",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/434d9dbbd750d5756224aad908c6d310367c5571"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(chat): @ file mention menu (064)",
+      "hash": "50cab35",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/50cab35244ff3447b60871a91b07db2cf5d59a37"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(enrage): collapsible blocks in orchestrator panel and agent sessions (051)",
+      "hash": "75a3f5f",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/75a3f5f2389a680818349fc52515b0c0e1cb4b72"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(scroll): mouse wheel scrolls chat, viewers, detail, settings and orchestrator (048)",
+      "hash": "7ee68d9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/7ee68d905fc317c49520031532cf13ec8cb07c10"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(input): real text cursor with arrows, home/end, delete and word moves (049)",
+      "hash": "8694ec0",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8694ec07065f15057e260cfb68219eec9e00c54c"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(settings): reduced motion option in Ajustes (054)",
+      "hash": "8a085b4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8a085b4f765b977e1312a3a84be1bc8f458e4237"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(chat): render markdown in agent messages (065)",
+      "hash": "96b125b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/96b125b62e344202e3b87ed75c92f3c1af628d20"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(chat): search and insert agent skills with slash (047)",
+      "hash": "a96212b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/a96212b109deade365693afc144620373305a643"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "fix(chat): show action and outcome for collapsed tools",
+      "hash": "aa926e3",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/aa926e3fe0dd8a58d96e4dabaf4c1800a233db8e"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(enrage): viewer on the right, orchestrator below the pipeline (066)",
+      "hash": "d3606a2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d3606a2f56b30a8f7904ae54c7f31012c30458ba"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(pipeline): board stage mapping for cards, ready for a stage source (053)",
+      "hash": "d43a4d6",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d43a4d6f7b720bb13b899dcc3ef3222f86ae9fdb"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "docs(readme): regenerate screenshots for current UI",
+      "hash": "d7b23b6",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d7b23b6b42b2e02c2be07db92b9d9ae99389ee09"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "refactor(ui): one shared wrap-aware row counter (056)",
+      "hash": "d83fbd6",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d83fbd63130ec29dc1951257b472c349a067f32a"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "test: strata mock server, color literal scan, role coexistence; drop dead code allows (059)",
+      "hash": "ebe5a51",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ebe5a517f071b4a56f964e659b0da7d5c1241bab"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "fix(orchestrator): queue messages for busy instances and wait for user instructions (060)",
+      "hash": "ed5d5df",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ed5d5dfc171e92ad6d2a05602c72db8d942f84a0"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(skills): / menu in Strata, orchestrator, Enrage and after text (063)",
+      "hash": "f6e154b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f6e154b68079bbee3c4b6abd9898ab83240bc67d"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(usage): real cost and separate cache tokens (052)",
+      "hash": "f78fde4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f78fde4ff9b642690e9577141084286d2bec299e"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(enrage): full mouse click, select column and card, focus orchestrator, place input cursor (050)",
+      "hash": "fabb328",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fabb328732e322d5e2c0142184144ec2c228b96d"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(settings): hide launch options for adapters that ignore them (055)",
+      "hash": "fb53b85",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fb53b85d7ccf82e97d071f4e39f9e196850295eb"
+    },
+    {
+      "date": "2026-12-17",
+      "message": "feat(chat): wire Stitch links and thumbnails into the chat (057)",
+      "hash": "ff89d5b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ff89d5b4eacf7c90f91885050ebfbcbd2f27cf6b"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 015 commit",
+      "hash": "01369b9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/01369b9f6f70edbc7005325c3a6396ff013ea78f"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(session): add JSONL session store (003)",
+      "hash": "0406853",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/0406853e3df77af087e2541d8c627eff91faf0fc"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "docs(readme): add automated screenshots and the tool that regenerates them (026)",
+      "hash": "04e0518",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/04e05189297744d65cec98a3ccdc249aed585941"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(backlog): add README features 025-026",
+      "hash": "05df3ae",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/05df3aef1f07638f35834592058e756b948d6f16"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 027 commit",
+      "hash": "0a3949f",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/0a3949f36ccff1dc2befe3591e5505625daf9b6e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(settings): adapter status screen and executable resolver (014)",
+      "hash": "0e131c2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/0e131c27317ca5e61cec6b69a0ef408af7f96b0a"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 023 commit",
+      "hash": "0f9a24f",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/0f9a24f1034f78081220bc6c13be1510b67cfa5f"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): multi-line chat input with wrapped messages and scroll (005)",
+      "hash": "121aa2d",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/121aa2d1c4afb4e97cc28d2bb05fc764dce8bef4"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(backlog): add 028-030 hardening and sonar features",
+      "hash": "1338dd2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1338dd2fe69f8e8f2a5b5affda4e012544f22cef"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: note on agy headless support",
+      "hash": "16ceef9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/16ceef9626886df2fdd4372d33393001c7dfb711"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 013 commit",
+      "hash": "1d3a4ea",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1d3a4eaa0fd5fd86ce70b7dcdbc597576a528648"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "docs: add design reference from Stitch",
+      "hash": "1e5b2ea",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1e5b2eaee58a6438f9f99ca546834928648b9da5"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(chat): decode Stitch thumbnails asynchronously with image crate (028)",
+      "hash": "1f226ef",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/1f226ef306e2d8376757fe26514a82dae7595fe3"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 020 021",
+      "hash": "2023f15",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2023f150098859f32b50595b8b98afe9964cb323"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add opencode serve HTTP/SSE adapter (010)",
+      "hash": "2ae45c0",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2ae45c0a5dfd0a098212a83e12306632d1ddd1f4"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(panels): per-role panels for programmer, tester and deployer (020)",
+      "hash": "2c446c7",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2c446c7d392410c5297d08fa6a08054da0ff373d"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: add notify dep",
+      "hash": "2f25036",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/2f250363674243727cd5b20d14595c8adbf69934"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "fix(ui): add compact dragon art so the welcome logo shows on normal-height terminals",
+      "hash": "303795b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/303795b3c80e387339deeda650d2db4a2d09d613"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add Codex exec --json adapter (008)",
+      "hash": "30e2a9c",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/30e2a9c6b7778ecf5842a1fd69993e893305b4aa"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(brand): dragon logo, block art and application icon (038)",
+      "hash": "32131af",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/32131afda8f9a00e5a426670e9c3cb5cc3fe6f9e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: add ratatui-image dep",
+      "hash": "3451c81",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3451c81ede16f96ca797155ddf14caf5e84e186d"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(install): add install.ps1 with the dt shortcut and README quick install",
+      "hash": "396e508",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/396e5083055317feb50e482ebe961a9c22a99bf0"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: ignore private tooling files",
+      "hash": "3ad7a7b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3ad7a7bd63d517e3bebd5fd00baad17c414166b1"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): polish layout, add icon set and welcome notice (033)",
+      "hash": "3b2296c",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3b2296c5111165636bacddd2ffe4461dbb1dd61b"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): agent detail view with reasoning, tools and subagents (012)",
+      "hash": "3dc1f76",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3dc1f765c648df2f4035ba4e076ec8cb0ede0b77"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 016 commit",
+      "hash": "3f5a221",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/3f5a221bf854c54e288a55470f6031b8fbc5bfb9"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 008 commit",
+      "hash": "41812fc",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/41812fca694979c7caaa5abd1a3f1be80df8b0c7"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: wire Plane kanban board DragonTUI",
+      "hash": "44abf13",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/44abf132cef0e70bde1bec07ea808dddcd06d1b2"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(harness): Enrage mode toggle with pipeline and role panels (022)",
+      "hash": "4550638",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/4550638e70e532f4bb89939bfe9303b3c0874a71"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 022 commit",
+      "hash": "45a5f7a",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/45a5f7a49cb29b930264cd64c269000376b2314e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(enrage): orchestrator configurable like a conversation (043)",
+      "hash": "480a683",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/480a6838c501d777f637cee70d8ea72af4bb5593"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 020 commit",
+      "hash": "49e1419",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/49e1419480ba1f80b8bdc05ac44b2f26ab28177b"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 002 commit",
+      "hash": "4b7c831",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/4b7c831436fd47663c149c2ebbe04716e47ae10f"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(dialog): selectable model list per agent with discovery (032)",
+      "hash": "50fba37",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/50fba3705840daedfd89ea0dca4ac1387d6fabce"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 029 commit",
+      "hash": "55180ae",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/55180ae5ba01ab22b7badcfc6c85d2de952015d1"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(harness): watch harness files and emit state transitions (017)",
+      "hash": "592a5d5",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/592a5d583ae1dccfc79d5bf197b199774fd6d6c9"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "docs: add Enrage mode screens",
+      "hash": "5ca1a7e",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/5ca1a7e32c043484e1d7cd77fb25c26306f9154a"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: ignore agent instruction files",
+      "hash": "6114b91",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/6114b9166f55fda3a97d200c9d97b9292b5cb298"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 021 commit",
+      "hash": "671e619",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/671e619f6566ab278196195d36e9a0cf0eca7988"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(chat): collapsible tool and code blocks with view, save, open and copy actions (036)",
+      "hash": "6ab5d43",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/6ab5d431e9086e4afe1e276dbc1bfd1594c870b6"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): three-column layout with focus navigation (004)",
+      "hash": "6bc6394",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/6bc6394a8c1e6f38abd71a554e8299e2b2da18d5"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(enrage): bottom viewer with agent and file tabs (042)",
+      "hash": "70bf782",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/70bf78212d7a34ccac5c9a499aa5c7a70c4379cb"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): centralize dragon theme and add status bar (015)",
+      "hash": "70ece78",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/70ece7840ece3ca8bd27af025ace6005e4c3f3d2"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: note on qwen4 harness behavior",
+      "hash": "76190e8",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/76190e8fafe43258539337b16d7dcc29dd350e41"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: run SonarQube only before releases, not per feature",
+      "hash": "76ca3b2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/76ca3b2dc2671159713b22f88e751d3d53e7e1c3"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 030 commit",
+      "hash": "77aeb0f",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/77aeb0fe2e9274691937f4965dace9a53958bf71"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(harness): detect and parse harness state read-only (016)",
+      "hash": "7a465e9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/7a465e923a97fa525f565ba71d260685dade47d8"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(harness): pipeline board view (018)",
+      "hash": "8049c6c",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8049c6c64a1f16ce90c5dca8e3dfef1c2bd1d641"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 019 commit",
+      "hash": "81e877e",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/81e877ed9839cfede881db8de8a91700b8a31a0e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): keyboard picker when the agent asks a question with options (034)",
+      "hash": "85f5e27",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/85f5e27cf0bb3604a28312bf449071d46414dbc4"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): live agents panel with selection and mouse (011)",
+      "hash": "8853182",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8853182a7ff87467b54582b51981f792e91abeb5"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "docs: add dev tier selection (qwen4/Haiku/Sonnet/Opus) to harness routing",
+      "hash": "89eecfa",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/89eecfacd3993ca1b80497ed98b4e87a57d5e0ca"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 024 028 029 030",
+      "hash": "8c75fe9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8c75fe98a2397d34d628cd2d07328f334c33d587"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "fix(enrage): wrap-aware auto-scroll in orchestrator panel and agent viewer (044)",
+      "hash": "8f9758d",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/8f9758d724a62c38850be382695706badf53e292"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(backlog): add live sessions feature 027",
+      "hash": "919fa12",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/919fa1275ca8829335f710bf96c110bc264260f9"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(roles): role pool with multi-instance sessions (019)",
+      "hash": "91d2584",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/91d25843394289b8c42d89822bfb70c188ab3237"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 018 commit",
+      "hash": "944b2c9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/944b2c9c85be6e4b002bb8019a7d2c20a693e572"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add normalized agent event model and adapter trait (002)",
+      "hash": "958c6ed",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/958c6ed176f2f25fff64c931904041350ffa2090"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 025 commit",
+      "hash": "981a618",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/981a61800f99e79208e7b0a1c6a9ccb5ade07a5e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 014 commit",
+      "hash": "98fceb7",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/98fceb76cd5935cb19a5f27087807e2c15ad51ce"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 017 commit",
+      "hash": "99be671",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/99be67170501d997a13d945d8bf869271dc9ae94"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat: scaffold ratatui app with quit loop (001)",
+      "hash": "9a6205d",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9a6205d6bc626a2dc13658fbd82474a9bd20d9b9"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add Strata SSE streaming adapter (006)",
+      "hash": "9a98805",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9a98805ddfd20c2a2d97d52155560d25d013123e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 024 commit",
+      "hash": "9c86cac",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/9c86cace3c08485a5f0157e4accb19bff6bea402"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 010 commit",
+      "hash": "a427c62",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/a427c62b22a0f23945c2781885cff647a28c0050"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 012 018 019",
+      "hash": "a5c0de4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/a5c0de4180580782f5fc62b4fab5b30b20491294"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: note smoke test command",
+      "hash": "acafe8b",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/acafe8bcf8d3cd12a97e639a7c309ea24aed4389"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: add shared async/http deps for adapters",
+      "hash": "ad19dd3",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ad19dd31da1f7e6f1d15dc9dfdcd379fde5602a1"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(enrage): orchestrator from the active conversation (046)",
+      "hash": "addb68a",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/addb68afe3a4d4457559b4aa9bb51f83e889c015"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 004 commit and release plan note",
+      "hash": "b0a1668",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/b0a1668e21f39589a269baee4a2d955d64603a2c"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 031 commit",
+      "hash": "b0f6ec2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/b0f6ec25034c26d7ccaaeb6d6dd4667fdd68117d"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "test(live): real adapter smoke tests for Strata, Claude Code, Codex and Pi (031)",
+      "hash": "b68e998",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/b68e998cd456b5ed6f2d25900cbda763355f9863"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add Pi rpc adapter (009)",
+      "hash": "ba38770",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ba3877004b379244360d081115c358a6f4158a78"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(harness): select, talk to, interrupt and resume agent instances (023)",
+      "hash": "bb84915",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/bb849155a86db75cc2aec19ad83e208831178173"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 012 commit",
+      "hash": "bcba870",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/bcba87064e7585c8a7394504ae9cc7f41436c75a"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 011 013 014",
+      "hash": "bf79632",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/bf79632186b888c66668d8b6f2512c0a5dffe4bf"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "fix(agent): deduplicate Claude Code usage events (029)",
+      "hash": "bf85deb",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/bf85deb664f06325e31aa5854f8917acf241a0e7"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): new conversation modal with persistence (013)",
+      "hash": "c1f0718",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/c1f071851ceb7efcfe6b89b422f1aaecef676f9c"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 005 commit",
+      "hash": "c239a8a",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/c239a8a2f9c17427d08308a8c71e150c9e1b70b2"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(live): connect UI to real adapters with persisted sessions (027)",
+      "hash": "c60ee49",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/c60ee4909183b8c3cfae524c7778f28108751b61"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: init dev harness and backlog",
+      "hash": "c7891f2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/c7891f23be751b8a03513f9b665f23bb436af260"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 011 commit",
+      "hash": "c96bff5",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/c96bff51fa3d6a772784222eaabc036ad9f95537"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 009 commit",
+      "hash": "cca929c",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/cca929cd82fbf8b1566b0ff81c7c099d30144053"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 027 022",
+      "hash": "ceaccf9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ceaccf90b77af9a245aee86b75882711acf1a9e4"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(agent): add Claude Code stream-json adapter (007)",
+      "hash": "d1ee438",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d1ee438d5ec8411bbae1da73a1a0bcf1dd0ba0ad"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): subscription usage bar for Claude Code and Codex (035)",
+      "hash": "d8218b2",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/d8218b20f5783ed1eb3fb98279de6669225781df"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 017",
+      "hash": "dac281e",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/dac281e42dd72325d0cfcebcecf3d4295ce4aa74"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(enrage): orchestrator as clean conversation, isolated launch and noise filter (045)",
+      "hash": "ddcf115",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ddcf115779e1dd57a0c8cfb40a8213a4491a2b6e"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(settings): per-agent default permission mode and extra args (040)",
+      "hash": "e00c0f4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e00c0f444ddfe4d7d64e7065fae8c2ec06bae9cb"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 006 commit",
+      "hash": "e0af072",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e0af07201ca01cafbad23688111163c5a048eb96"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(lifecycle): close and delete conversations and agents, auto-remove subagents (037)",
+      "hash": "e636de9",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e636de9582b6e138bbf05185b347230c3710122a"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(backlog): add e2e smoke feature 031",
+      "hash": "e9d1bd8",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e9d1bd89ba21e026413c1a136c8c4e93540ae560"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(enrage): always-on orchestrator with dragon command protocol (041)",
+      "hash": "e9e6a00",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/e9e6a00734f0e6f5809d541ba219c77a70d7b2be"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 028 commit",
+      "hash": "eac7b24",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/eac7b24bb151b231be56f8241371965832fe7a2d"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(backlog): add Enrage mode features 016-024",
+      "hash": "eb9dbc6",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/eb9dbc626bd21dcb3b849d1e33601033dec49292"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 003 commit",
+      "hash": "ef38fbb",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ef38fbb7c34d99f0b8fcb8529c5ccc33770f0527"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "fix(enrage): drop duplicate orchestrator role panel from the bottom row",
+      "hash": "f0715ae",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f0715ae4683a8562588c5dc164faf37a28bbae2c"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: record 007 commit",
+      "hash": "f16c720",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f16c720c020558e54e916ff6708adc4022b89e14"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(chat): Stitch link detection and thumbnail fallback (021)",
+      "hash": "f688fb4",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f688fb452eca754b5c14ca8664ae2f02f5a40fe1"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "docs: add project README (025)",
+      "hash": "f6a3bb8",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f6a3bb8a5b11e951ace961b0b3ea60439b8a64e0"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(brand): pixel art dragon silhouette generated from a single grid (039)",
+      "hash": "f933f49",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/f933f49c56b0110c14aad45f64dddcf2be924937"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(tester): run SonarQube scan on the homelab over ssh (030)",
+      "hash": "fa89699",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fa89699c854e899d931110147e58302d596c9b25"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 023",
+      "hash": "fbbb4eb",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fbbb4eb4573a2951e1d9d6d7f6cbd12445a17e2d"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "feat(ui): flame transition when entering and leaving Enrage (024)",
+      "hash": "fe2dc42",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/fe2dc4237950a2fa467f168ef05077d9e2efe270"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "chore: start 025",
+      "hash": "ffcfe36",
+      "url": "https://github.com/hectorrdez/dragon-tui/commit/ffcfe369256a87ac5742cac796099570c933c234"
+    }
+  ]
+}

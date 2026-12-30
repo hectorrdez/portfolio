@@ -1,0 +1,488 @@
+{
+  "slug": "scouttech-ui",
+  "visibility": "public",
+  "total": 71,
+  "first": "2026-10-18",
+  "last": "2026-11-20",
+  "byDay": [
+    [
+      "2026-10-18",
+      6
+    ],
+    [
+      "2026-10-19",
+      7
+    ],
+    [
+      "2026-10-20",
+      22
+    ],
+    [
+      "2026-10-21",
+      7
+    ],
+    [
+      "2026-10-22",
+      15
+    ],
+    [
+      "2026-10-26",
+      3
+    ],
+    [
+      "2026-10-28",
+      1
+    ],
+    [
+      "2026-10-29",
+      7
+    ],
+    [
+      "2026-11-10",
+      1
+    ],
+    [
+      "2026-11-18",
+      1
+    ],
+    [
+      "2026-11-20",
+      1
+    ]
+  ],
+  "byType": {
+    "feat": 18,
+    "docs": 4,
+    "test": 1,
+    "chore": 35,
+    "other": 13
+  },
+  "commits": [
+    {
+      "date": "2026-11-20",
+      "message": "chore(harness): scope harness temp to .claude/tmp and auto-clean residue",
+      "hash": "8d516dd",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/8d516dd0b5ca48458d7463af6e683f2fd17da12d"
+    },
+    {
+      "date": "2026-11-18",
+      "message": "chore(harness): skip SCM in sonar scan when run from a git worktree",
+      "hash": "74a37a6",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/74a37a68cf2338ae2da81423303a9220fc93f6d4"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "docs: add ecosystem workflow override to harness docs",
+      "hash": "6e47a65",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/6e47a65288acdbd50f8dc8af5ec76e61a14758b5"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "chore(sonar): send lcov report and classify src tests (SCOUT-453)",
+      "hash": "4e0f3c2",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/4e0f3c25b9b51df8c17d9056294187ac204c595d"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "test: write Vitest coverage to coverage/lcov.info (SCOUT-453)",
+      "hash": "8055206",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/805520604b8bfbe16a06acbf1100dc352b1324d0"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "docs(harness): add feature 020 coverage-pipeline (SCOUT-453)",
+      "hash": "a5c123d",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/a5c123df05be49f728c23b5873c2828b6dd2a5b2"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "chore(test): add @vitest/coverage-v8 pinned to 5.0.4 (SCOUT-453)",
+      "hash": "a9afd3f",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/a9afd3f1a4565762e78beb2f884d9d16f63f66d8"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "chore(020): record commit hash f945ccc",
+      "hash": "d3677ca",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/d3677ca2bfc814701216814c4b54e3dfa7cffb23"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "chore(sonar): sync shared sonar.cjs and verify.cjs (SCOUT-453)",
+      "hash": "e6abda9",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/e6abda90d0a714116edab69bcb800782a87b1eb3"
+    },
+    {
+      "date": "2026-10-29",
+      "message": "chore(020): mark coverage-pipeline ENDED (SCOUT-453)",
+      "hash": "f945ccc",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/f945cccc5b63b173d698115864e15299f43b3f8d"
+    },
+    {
+      "date": "2026-10-28",
+      "message": "Add SonarQube verification to testing flow",
+      "hash": "ea9d7b3",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/ea9d7b3af1dea1123eb014304491604e25689619"
+    },
+    {
+      "date": "2026-10-26",
+      "message": "feat: Aside sidebar component (019 aside)",
+      "hash": "35887ef",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/35887efeffc174fa88b5b6d326f51f94be7ab284"
+    },
+    {
+      "date": "2026-10-26",
+      "message": "chore(019): record commit hash 35887ef",
+      "hash": "7020717",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/702071734a14b8c3b85336784045a99fc3bf7e71"
+    },
+    {
+      "date": "2026-10-26",
+      "message": "Merge feat/019-aside into dev",
+      "hash": "7d89381",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/7d89381c8fb5bd0391e9c82b8646131383e84ab9"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "Merge feat/016-public-header-demo-playground into dev",
+      "hash": "2a19fe0",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/2a19fe064b58a006042ea33ad1e8ac62a1ce748e"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore(017): record commit hash d51d230",
+      "hash": "483a6cd",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/483a6cdf779019eaf6ef8a0d1fb23528924e32bf"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "feat(public-header): no-wrap nav/buttons and session slot (015 public-header-polish)",
+      "hash": "6e15ddc",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/6e15ddc01adffc8f826ad34b83e05570041c1802"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore(018): record commit hash e38c78c",
+      "hash": "8f4844d",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/8f4844df9d1a5026b797afef7c3c9f8cf659330c"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore(demo): PublicHeader as one header with toggles (016 public-header-demo-playground)",
+      "hash": "a0975f0",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/a0975f09d553d1c4591c51cf66fb4f897e96dd61"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore: release v0.8.0",
+      "hash": "a6524b8",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/a6524b8800ecff2dc622bbc35e817da92e6d319d"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore: release v0.7.0",
+      "hash": "c9bc790",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/c9bc7901896c9f6d0c75d0f647e21c31ef65a19a"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "feat(button): wrap opt-out prop (017 button-wrap-optout)",
+      "hash": "d51d230",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/d51d230595b826cb3ed0a445de4663f07663e4ca"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "Merge feat/017-button-wrap-optout into dev",
+      "hash": "d87ecc8",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/d87ecc8e7742055798b88bf5e2ba9aa94d0c0fb1"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore(016): record commit hash a0975f0",
+      "hash": "dafcea3",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/dafcea36804160825feabad71a91303c2f0f94cb"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "Merge feat/018-no-license-page into dev",
+      "hash": "df80d81",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/df80d817b000d63101df09490641596707b25c6d"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "feat: NoLicensePage + SCOUTTECH_PATHS account routes (018 no-license-page)",
+      "hash": "e38c78c",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/e38c78cb6b3db92e4d90d3ec71a4a94dfac68f69"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "feat(public-header): unify public header look (014 public-header-unify)",
+      "hash": "ecc01e5",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/ecc01e5612f07384047e40010dbe1dc018223549"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "Merge feat/015-public-header-polish into dev",
+      "hash": "f872d1b",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/f872d1b5a7fc912fb2ce60e6b8135ba97fe3d70f"
+    },
+    {
+      "date": "2026-10-22",
+      "message": "chore(015): record commit hash 6e15ddc",
+      "hash": "fc1a6dd",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/fc1a6ddadb1259a81abd3231530ed781aea4fdfa"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "chore: dev script uses --force to avoid stale prebundles",
+      "hash": "0a98f63",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/0a98f639a59b0ebd7c446ec0a830145138d5fbe6"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "chore: release v0.6.0",
+      "hash": "190b712",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/190b712d8b4f25edf4a717f8cb3a25f824432bdf"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "chore(kanban): register review stage (Revisar en PRE)",
+      "hash": "601e669",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/601e6698eadb5e7f52027f5ce0f7633e40405e03"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "Merge feat/013-public-shell-layouts into dev",
+      "hash": "6204b1d",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/6204b1dc409c91d4ed0c9e67c731cc0c7491aef6"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "Merge feat/dev-force into dev",
+      "hash": "6648f87",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/6648f8751e93dfa951dadd8e3060de7d0cff106d"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "chore(013): record commit hash b0fc36f",
+      "hash": "70b4f7c",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/70b4f7c8790b4164d137c97953217c358f3460ea"
+    },
+    {
+      "date": "2026-10-21",
+      "message": "feat(013): PublicHeader, PublicFooter, LegalLayout, scouttechUrl",
+      "hash": "b0fc36f",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/b0fc36f72cf253e418c0ebf05ec4c42f1555b397"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(010): record commit hash 3fb8dc3",
+      "hash": "14cfa80",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/14cfa802a3e5b493be38ac0ae4720aa06dd72a95"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore: sync package-lock version to 0.4.0",
+      "hash": "1bbbb5f",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/1bbbb5ffd057c2d06ee188feb1a310f117cfb2fc"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(012): record commit hash fd1f665",
+      "hash": "1ee7010",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/1ee7010f0e24b4449010c6ec4b3525c3594cc42a"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "Merge feat/011-badge-tabs-emptystate-skeleton into dev",
+      "hash": "20cb967",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/20cb9674b39e77b2460b3e360714092a188e6f1a"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(009): record commit hash ce1e241",
+      "hash": "3877613",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/3877613dcb427dd3fe5500a770fbb80fbe0117cc"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(010): Modal dialog with focus trap, Escape and focus return",
+      "hash": "3fb8dc3",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/3fb8dc357697310b5ed78ef9b4c6a875b6dce992"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(007): product-marks-auth-header — ProductMark, AuthBrandHeader, v0.4.0",
+      "hash": "4b3d09a",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/4b3d09aa53ea1f0c24664b2d97deb7897daaa8d0"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(008): record commit hash ce4cdf3",
+      "hash": "560978d",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/560978da583d5aa065cc3f83b9c9bdbcb8df1a97"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "docs(007): escape pipe in ProductMark README row",
+      "hash": "60f71e4",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/60f71e48ca62743bc8586597cf883e08f2f24809"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(011): record commit hash df0a6b9",
+      "hash": "856fc96",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/856fc96d1e7dfdf93330e06853b13f1ad0769868"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore: add features 008-012 (common components phase 2)",
+      "hash": "85871f7",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/85871f7751b823f422d175de6988e742cd29ec1f"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore: release v0.5.0",
+      "hash": "8d01618",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/8d0161897b3f6ab24d90bf0b2b438ebe48a22051"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "Merge feat/009-layout-row-column into dev",
+      "hash": "938dd83",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/938dd83b9404a56392bda253fc6ac6961a37e283"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "Merge feat/010-modal-dialog into dev",
+      "hash": "b1a431f",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/b1a431f5aaab1609423befe4b84b1f388e804162"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(007): record commit hash 4b3d09a",
+      "hash": "bb8257c",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/bb8257c9914b3b61c4463c539501b360878c11cf"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "chore(006): record commit hash c7262fd",
+      "hash": "c70447a",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/c70447ad08bdc27c3ed7561e7538ac8270b6df95"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(006): ecosystem-theme — neutral light/dark base, 4 brand themes, v0.3.0",
+      "hash": "c7262fd",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/c7262fde48df5c22a2acceaff3f5ba0d29673679"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(009): Row, Column, RowInverted, ColumnInverted layout wrappers",
+      "hash": "ce1e241",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/ce1e241593083944b00263d04f88205294d75c39"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(008): Textarea, Checkbox, Radio/RadioGroup form controls",
+      "hash": "ce4cdf3",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/ce4cdf3e5a9ba4d12ffe2cedc76e028c662cd98d"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "Merge feat/012-table-fileinput-dropdown into dev",
+      "hash": "d282a7a",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/d282a7acc8588e57b13718bc3ce9f780c372377c"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(011): Badge, Tabs, EmptyState, Skeleton",
+      "hash": "df0a6b9",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/df0a6b965db10cc115214f127402c2414d71ea10"
+    },
+    {
+      "date": "2026-10-20",
+      "message": "feat(012): Table, FileInput, DropdownFloating",
+      "hash": "fd1f665",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/fd1f6652fccb30060d7e59875c250ec39f608831"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "chore(demo): expose dev server on LAN (--host)",
+      "hash": "113ba01",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/113ba01568203353b9e1ead740364f55ebdd0008"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "feat(004): export-field-classes-root — root exports for error/mandatory classes, v0.1.3",
+      "hash": "2f5a3ca",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/2f5a3ca5c1f25562cb3dfe0679bd0e144a9f8601"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "chore(005): record commit hash 4e14369",
+      "hash": "423cbfb",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/423cbfbeb13fd001aa5ecba8521594eda1362155"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "feat(005): cards — Card, StatCard, CookieConsent, card tokens, v0.2.0",
+      "hash": "4e14369",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/4e1436984bfb6303dbed9490822f882c2bea8551"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "feat(003): danger-soft-mandatory-exports — danger-soft variant, mandatory fields, public control classes, v0.1.2",
+      "hash": "51e2bfa",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/51e2bfa3e73f9e595becb216464c7301e96bb1f1"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "chore(003): record commit hash 51e2bfa",
+      "hash": "5f5a2a2",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/5f5a2a29425fec1387211b48c18384334d905835"
+    },
+    {
+      "date": "2026-10-19",
+      "message": "chore(004): record commit hash 2f5a3ca",
+      "hash": "cecb2f5",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/cecb2f5b57fdea86c13832e3b2b399d2d7504e0c"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "chore(002): record commit hash 46ab04c",
+      "hash": "1329359",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/1329359f504367222eec8dcfcaf235829eb9def3"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "docs(notes): npm 12 git-dependency findings for v0.1.0",
+      "hash": "35f1013",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/35f1013f10f140e6bcba7744bb384700c8d84264"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "feat(002): demo-scouttech-theme — scouttech test theme, 6-combo contrast, v0.1.1",
+      "hash": "46ab04c",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/46ab04c8fbcef48123e8eef186d0edebc67264b2"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "chore(001): record commit hash a430868",
+      "hash": "608e9d8",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/608e9d829c65556246c61f0bc2d199fa0437c6a6"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "wip(001): tokens contract, 6 controls, ThemeProvider, demo and tests",
+      "hash": "6da4db7",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/6da4db7ae7447ebe3ab7370d60283a1d37b69dda"
+    },
+    {
+      "date": "2026-10-18",
+      "message": "feat(001): tokens-and-controls — full demo, demo script, library rule",
+      "hash": "a430868",
+      "url": "https://github.com/hectorrdez/scouttech-ui/commit/a430868845ac6b67d85a3007e3c9aed784a7eab9"
+    }
+  ]
+}

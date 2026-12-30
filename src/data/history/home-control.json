@@ -1,0 +1,1349 @@
+{
+  "slug": "home-control",
+  "visibility": "public",
+  "total": 217,
+  "first": "2026-11-06",
+  "last": "2026-11-23",
+  "byDay": [
+    [
+      "2026-11-06",
+      50
+    ],
+    [
+      "2026-11-07",
+      50
+    ],
+    [
+      "2026-11-08",
+      54
+    ],
+    [
+      "2026-11-09",
+      28
+    ],
+    [
+      "2026-11-10",
+      30
+    ],
+    [
+      "2026-11-20",
+      2
+    ],
+    [
+      "2026-11-23",
+      3
+    ]
+  ],
+  "byType": {
+    "feat": 87,
+    "fix": 18,
+    "docs": 5,
+    "test": 6,
+    "chore": 85,
+    "other": 16
+  },
+  "commits": [
+    {
+      "date": "2026-11-23",
+      "message": "docs: public README and scrub internal infra details",
+      "hash": "50581d4",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/50581d4e906bbaef18a4c2ca26d71c7a82d56ca1"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "docs: drop link to private testing repo",
+      "hash": "c526c66",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c526c667debf7f4d697f8518db29434d93335ffc"
+    },
+    {
+      "date": "2026-11-23",
+      "message": "docs: public README and scrub internal infra details",
+      "hash": "e625c99",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/e625c99c4e1b57a3c81962c3cf8e7ae8b46c8d48"
+    },
+    {
+      "date": "2026-11-20",
+      "message": "chore(harness): scope harness temp to .claude/tmp and auto-clean residue",
+      "hash": "c61d57e",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c61d57ef08d4713cdeaf51e9e0a909825ea9e23d"
+    },
+    {
+      "date": "2026-11-20",
+      "message": "chore(harness): scope harness temp to .claude/tmp and auto-clean residue",
+      "hash": "f60a911",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/f60a911d32699f9a8b7d662c2ea48f70737d9f4c"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix: hold derived panel writes until the first settings sync settles",
+      "hash": "016b50c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/016b50c5f1583b674abf70bf7ab50406ceb7ee22"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: history 159",
+      "hash": "06eacb3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/06eacb32aff6f9913b149d6d48938f6b84be0a0c"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "merge: dev into main (features 164)",
+      "hash": "0f467bd",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0f467bd24df24db5199fce6db9977ed787d9bfa1"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "Merge origin/main into main (remote-only merge d32ce5c, no content change)",
+      "hash": "2491452",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/2491452464c9b8d14a1c1d90642158f52ddb5f7f"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(devices): feature 162 filters drawer in device panel",
+      "hash": "2a8b53b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/2a8b53b0c9718301be6ca245272b231e92e36e33"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: add feature 024 spec",
+      "hash": "2f23aca",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/2f23aca22ddebb07363a116320fc15b70b8d40b7"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix(161): slabs do not occlude zone chips",
+      "hash": "32444cd",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/32444cdcf90a60ed22f89f50e2b1ab428b28298e"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: mark 164 ended",
+      "hash": "3734a99",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/3734a99c2a65cf2f93a6bc10ebdb39e583507807"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: mark 161-163 ended",
+      "hash": "3975007",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/3975007ea78cd92eed34cbcfe01851cc58c67850"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "Merge branch 'feat/161-house-zone-point-climate' into dev",
+      "hash": "4fb8826",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/4fb88269c626df13bc1c09c35ee13f52ce898aea"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(161): hide zone chips occluded by walls, slabs or furniture",
+      "hash": "543680c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/543680ca2a5546d8b82842cd197897e4928d7f23"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix(164): coalesce areas refresh, sanitize reload errors",
+      "hash": "5c74d1b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/5c74d1bd4390256815e326e317286324572dbc17"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix(164): mark areas refresh calls as intentionally fire-and-forget",
+      "hash": "67a0f54",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/67a0f549b9dc75c5142f67f1042822a087c061a1"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(161): zone points show mean temperature and humidity",
+      "hash": "6ae443d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/6ae443dbb8def3481f8f2caed6be1398a0816369"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: record 024 commit",
+      "hash": "772f1e6",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/772f1e6797d273fa6fe122b0f3326a0b3913fd29"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: notes",
+      "hash": "79d70df",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/79d70df5bb7ac3089aaade53bc39a61c94bf331b"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: add features 161-163 specs",
+      "hash": "7b78e0b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/7b78e0b6b7c1a6a530e089c476371d7210663f76"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "Merge branch 'feat/162-devices-filters-drawer' into dev",
+      "hash": "8000f4a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/8000f4af39eddee68a058d2a0d3f8d871f0785fe"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(159): climate history cards join the editable telemetry layout",
+      "hash": "91c7e56",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/91c7e56407f7c22c5a6ead96458544ec7e6c60c4"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(telemetry): 163 charts drawer lists devices with ADD, field popup and filter modal",
+      "hash": "94846a7",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/94846a76024c813c16f863a1c68c06cc029cac5b"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix(024): start the reload cooldown only after a real reload attempt",
+      "hash": "a64d379",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/a64d3791d5d3baab555715bd5a335acc6e3268ae"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "Merge branch 'feat/163-telemetry-charts-add-flow' into dev",
+      "hash": "cdca2fe",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/cdca2fec367c3357b52d494bace7c28c4cef9752"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(164): settings page with RELOAD DEVICES",
+      "hash": "d097d5b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/d097d5b26a944f7bb4fd58edd164606e12abf42d"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "fix(159): hoist default climate options (sonar S7737)",
+      "hash": "d161591",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/d1615916fe1235a12fe0ff7bcd04bcfa08ee32f0"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "feat(024): POST /api/ha/reload - reload allow-listed HA config entries",
+      "hash": "d6e0734",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/d6e07348fff99b8623a9a931f0b627eaf424bcaa"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "merge: feature 164 settings-page",
+      "hash": "da10294",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/da10294017d9dffded3c8f3bf67b0e7a93c4c32e"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "merge: feature 024 ha-reload-integrations",
+      "hash": "dccac68",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/dccac683aae67b9699adc7ba98cfd5d7a5d03b7b"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "Merge feat/153-157-events-and-actuators into main (features 153-160 events, actuators, climate cards)",
+      "hash": "e24e95d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e24e95d762a4b77e9939053f3406e759e6964151"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "chore: add feature 164 spec",
+      "hash": "f8e0e30",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f8e0e306d3b9ee78cd6e8973f8498ba30aa06118"
+    },
+    {
+      "date": "2026-11-10",
+      "message": "test(024): cover HA reload unreachable",
+      "hash": "f8fc620",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/f8fc6200dcdb3684d363ba0aa286ff078c7cce09"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: record 148 history",
+      "hash": "0ef32cc",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0ef32cc10db793b9da1545fcff5cd46f0ffdb8af"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 150 commit hash",
+      "hash": "1f9f493",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1f9f49341bb2faec27cea6ffad50cdecc40933b7"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(152): bind 3D rooms to real HA areas + altillo hatch",
+      "hash": "22e7728",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/22e77284cec1ed05e47d79af843ae1936fca6f22"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 149 commit hash",
+      "hash": "344907c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/344907c8ae8ea88dbd96b78e8f67d6e46e492c7e"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(154): home3d-select-zone-on-marker",
+      "hash": "4051630",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/4051630772ea88bf0ba2eb1765fd0e15696bef81"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(158): climate history split into temperature and humidity cards",
+      "hash": "448f64a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/448f64a476ef01e0f85f15e3c7a0688933806099"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(149): 3D house from real DWG floor plans",
+      "hash": "48012e2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/48012e2c9ade0051dfadcd6e3949a41677edd724"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 152 commit hash",
+      "hash": "4fd1711",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/4fd1711ab27160c78f3d00cadd6bf3b941e06063"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 151 commit hash",
+      "hash": "52e5be6",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/52e5be66dd8478acba2befadd7bf039145a74a99"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 155-157",
+      "hash": "66ab56d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/66ab56dc18209c766973323cd763afbacc996bcd"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "merge: feature 158 climate history split cards into 160 branch",
+      "hash": "845040d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/845040d27b7e696e0082e79ee0b96199f646161a"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(160): chart width options 25 and 75 percent",
+      "hash": "8473546",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/84735468433a3b50f17d8b65ed6a73a7190c1a17"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(151): 3D CAD drawing of the house from dwgPlan.json",
+      "hash": "887fc87",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/887fc871fc6522031f2791438c97c4a0fa412945"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "Merge dev into main (feature 148: E2E suite moved to home-control-frontend-testing)",
+      "hash": "8997020",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/8997020da8c3c69e86b045ce6beee39cf6db1309"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: ignore .vitest cache",
+      "hash": "8d3a964",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/8d3a964bd36adc91733f61e2055d4703733d58fc"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 153",
+      "hash": "92320af",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/92320afa94342303b6527f9262322745696a1521"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(155,156,157): compact actuator tiles, long-press menu and cover tap logic",
+      "hash": "a8bece8",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a8bece814f508e11dbb85714f99ef515a8f25ea5"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "Merge branch 'dev' into main",
+      "hash": "b0588b7",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/b0588b7a1064d66e2889db8d3381a421069bd14b"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "test: fix order-dependent DeviceDetailPage title test",
+      "hash": "c6f2c58",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c6f2c58a12f25eefee0555491e8a6f91d3367f6b"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "Merge dev into main (features 149-152: real house 3D plan, whole-house view, CAD export, HA areas)",
+      "hash": "cb45a58",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/cb45a587dff027bf5c491d4507a5172a63168f86"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "Merge dev into main (features 153-157: events panel expand, zone marker select, compact actuator tiles, long-press menu, cover tap logic)",
+      "hash": "d32ce5c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/d32ce5c2072406baac588c6139f537970de02290"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 154",
+      "hash": "e2e66c6",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e2e66c6dcfbac371c707bc4ac45669164032a2d9"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 160",
+      "hash": "e468c4f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e468c4f952717c09613d88e0d370b6875778e60c"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(153): events-panel-expand",
+      "hash": "ecab524",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/ecab524e46d75c9f33e8c6e99566c7b929c291d8"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(148): move Playwright E2E suite to home-control-frontend-testing",
+      "hash": "f986453",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f98645390acba28ff4977365bffaa3bc28e903b3"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "feat(150): whole-house 3D view with clickable floors",
+      "hash": "fecb3b1",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/fecb3b1e59b1c643db1ef9349376fdb2799d13e6"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: backlog 158-160 (climate history cards, chart size 25/75)",
+      "hash": "ff4c1a8",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/ff4c1a81c813c9f2ae15157ec53ffb921e5fe74e"
+    },
+    {
+      "date": "2026-11-09",
+      "message": "chore: history 158",
+      "hash": "ffbf176",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/ffbf176857aa0ad03c77bfa0c756dfb5722d423d"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "Merge feat/139-server-alerts (139, 145)",
+      "hash": "04a4363",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/04a4363875649bd6cf0d986cd25574caec1dcc37"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(143): home-preset-modes - MODES menu on Home 3D for covers with saved positions",
+      "hash": "0561272",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/05612722c33ed1a71046b909aaf01e30e27cc103"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 015 commit",
+      "hash": "05f98ad",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/05f98ad8b1f32b48fa41263de2f605f44f2a9517"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: E2E_PORT env override for parallel worktrees",
+      "hash": "0d5b4e2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0d5b4e2647977c48be3a15d730a36bd9a2d90957"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 140,141 history",
+      "hash": "0d908e9",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0d908e9f5635a1f645874736a97533ebb5b1d7f7"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 138 commit hash",
+      "hash": "12cad92",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/12cad922b29883bd8d09efb210a455ea290f8f18"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(016): change-bus-sse - in-process change bus + resource_changed on SSE stream",
+      "hash": "1390eec",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/1390eecd8a489451f592a565344c1b95b24ecf4b"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "Merge feat/142-actuator-presets-ui (142, 143)",
+      "hash": "1432bc2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1432bc2b36bcc3d323bf87e1fa2de0870623085f"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "fix: mock remote-change test after merge (keep kitchen light id)",
+      "hash": "14ed4e3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/14ed4e358a13e13f2df57f78c31fe99c63e3934f"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 146 commit hash",
+      "hash": "155f27c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/155f27c2566ad1fd596205c252d66ebed3aa9bf6"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 021 commit hash",
+      "hash": "2945f45",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/2945f45ac595d0dfc3aa705ccc1f1473341df274"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 134 commit hash",
+      "hash": "314f62f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/314f62fde3f73d862285375c2541cdacf12eb6bb"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 022 commit hash",
+      "hash": "39d490d",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/39d490d6807b483ce2b037b6b8a15eb413854397"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(015): dokploy compose stack and nightly postgres backup",
+      "hash": "3ac3c0d",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/3ac3c0ddd125c45635a9246edd3c9289dabe888c"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 147 commit hash",
+      "hash": "457f8c8",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/457f8c836d92c267492174795f05f477cbb7be20"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 023 commit hash",
+      "hash": "5b6d438",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/5b6d4382846522b5d7f312c4de8a3c6ee95a734e"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(142): actuator-presets-ui - save and run named cover positions on device detail",
+      "hash": "62fb98b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/62fb98bdf25d323a459bb0474647efd6b31b41f0"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(138): resources-live-refetch - aliases, calibrations and alert rules refetch when another device changes them",
+      "hash": "716ac6b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/716ac6ba34534a3ac389ab9ece69e207c98a03a0"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(017): settings-api - synced settings document API with versioning",
+      "hash": "730dbd4",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/730dbd4f3663f6257b95d935b8bade4cecdac72a"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 137 commit hash",
+      "hash": "73680b1",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/73680b1f17ead583fba99850ad9907eb1b99dcbd"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(135): widgets-synced - telemetry chart layout shared across devices",
+      "hash": "7850e75",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/7850e7578d133d5aa6310bba2aedf0a63c461854"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(147): zone-colors-in-charts - per-zone colors in all chart surfaces",
+      "hash": "79b9ca3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/79b9ca3bfc078403177d4f75ffd1f9446be3d10b"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(133): settings-api-client - HomeApi settings get/put/delete, 409 conflict, mock",
+      "hash": "8045c27",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/8045c276f3e2d62d6a5ba2cc474297a3a85de7c5"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(134): synced-setting-store - server-backed setting store, offline cache, one-time import",
+      "hash": "80e9088",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/80e90883bba7116cf78e634ea4bde68bd67d7e45"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(018): event-log - events table writer, GET /api/events and retention",
+      "hash": "82a4619",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/82a46191ee263771d8691d3ba8dd0a111fa435b2"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(137): chart-filters-synced - CHARTS panel filters shared across devices",
+      "hash": "87dd2d3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/87dd2d359bf9490fdd90e8b232a703cb2b9bd481"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "docs: record 144 commit; add features 142-143, 145-147",
+      "hash": "8981821",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/8981821e68855f9fc440a421eb7d452ecbff4022"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(023): ha-state-cache - in-memory HA states and registries fed by the WebSocket",
+      "hash": "908f387",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/908f38729096d5c0f5a6b857f2fe95439383a25e"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(021): actuator-presets - saved cover positions and apply endpoint",
+      "hash": "945d04b",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/945d04b440bb4cce31c860a28dab2c71f497c905"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(022): ha-client-hardening - single-state reads, one request helper, timeouts, retry, WS heartbeat",
+      "hash": "95d2b28",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/95d2b28232bdc27819942077bc4629bd1d31e82d"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(144): climate-history-split-charts - stacked temperature and humidity charts",
+      "hash": "97cadec",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/97cadecf9f16ebcf49afbdfe822fc018e1696488"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 139,145,142,143 history",
+      "hash": "98f481a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/98f481a801f1814100d4578e75013f2863e04947"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 017 commit hash",
+      "hash": "9b965b8",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/9b965b8b210dd9fa31f3f00ea9f556f264a2b7d6"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(019): ha-recorder - record HA state changes into event log with availability tracking",
+      "hash": "9db5b46",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/9db5b46ad0d4575bd3ae2887c1cdd6ad3d0bc2f5"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(141): event-history-page - /history page over the event log",
+      "hash": "a28ed17",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a28ed1727d2238dc39d0a021480ef69256398109"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 020 commit hash",
+      "hash": "a38b71d",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/a38b71d3cc2d21d39b609c49f9ddf5f473ac8198"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "fix: localeCompare in mock seed sort (Sonar S2871)",
+      "hash": "a420aa2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a420aa2be1a7f378bb03fb88aa0cc3c468483bc5"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "docs: add features 021-023 (actuator presets, HA hardening, HA state cache)",
+      "hash": "a51c751",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/a51c7519442da5090c23d97615452fd7d08b8fcc"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 135 commit hash",
+      "hash": "a8e799e",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a8e799e885cd140c6801d4f6f504b854a906213f"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(139): server-alerts - consume server-side alerts, acknowledge on all devices",
+      "hash": "b318fd2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/b318fd20f3b9edf310b9ff2f26c4e506f3bfc372"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(132): client-identity-server-events - client id, SSE server events",
+      "hash": "b53eb45",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/b53eb45b9f8a5310f99eecf3c9a1db20edc7278c"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 016 commit hash",
+      "hash": "bbf8e06",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/bbf8e06d7ba6524250d44eb39a621b684f14f0a7"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 136 commit hash",
+      "hash": "bd7a76c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/bd7a76c0c0490054ebe7ce46287f7404cf03e3e4"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(145): alert-system-notifications - OS notifications for server alerts when hidden",
+      "hash": "c04dbcd",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c04dbcd4fd45b5b02b2ab7c3c2dfc1325aefa5d2"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 132 commit hash",
+      "hash": "c54cb26",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c54cb263786f15330dff07fb32775ca645be21b6"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 133 commit hash",
+      "hash": "d0e2c5b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/d0e2c5b2888a795012f7b0fd2b6217d10c42b72e"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(020): server-alerts - server-side alert engine, shared acks, SSE alert frames",
+      "hash": "de4cfef",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/de4cfefdbce11929e5f1adf54b8ba1b6262c6eb9"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(136): panels-synced - telemetry fixed-panel visibility shared across devices",
+      "hash": "e05ae53",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e05ae53a750f2f48457a54a0c662cacf99152bd3"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 018 commit hash",
+      "hash": "e3de0d2",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/e3de0d2939c943e14d264e9b54932a41d9a89929"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(140): events-feed-from-server - event feed seeded from the server log + HA LINK LOST",
+      "hash": "e4dacc2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e4dacc21359183f039ec20cc37d0275121e14222"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "chore: record 019 commit hash",
+      "hash": "f5a072b",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/f5a072b888f59622b2db181458e7d2d6aa7a0301"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "feat(146): chart-width-modes - full/half/third width for live charts",
+      "hash": "f7a0893",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f7a08936bd814b7344c409648d90ace199a295b6"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "Merge feat/140-events-feed-from-server (140, 141)",
+      "hash": "f80dd58",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f80dd58b77a533ad2dc2eb1d2614b50a2a965362"
+    },
+    {
+      "date": "2026-11-08",
+      "message": "fix: make MODES menu container focusable (Sonar S6852)",
+      "hash": "f9f172f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f9f172f2ad2ee30823a80afe9d5c477d764ea49b"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: backlog 010-012 (cover calibration, move percent, alert rules)",
+      "hash": "0234c48",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/0234c48322f3446bed5ed3cfe69c6c9f6b294b05"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(devices): device detail page (122)",
+      "hash": "06fab67",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/06fab6707932ee0ff5a940f3e7edbfc4336a5745"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 014 commit",
+      "hash": "12bc70d",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/12bc70d6fff7d42ea5ece27f4393b2a45d6eafaf"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 114 commit and plan features 130-141",
+      "hash": "1eeac7e",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1eeac7e21cf34976fdee7d3b2cc73d29ea11e659"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(011): move calibrated cover to a percentage",
+      "hash": "1f8479f",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/1f8479f317af9bc214cc5fe870edf07ba5ee2e03"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(128): alert rules editor on device detail page",
+      "hash": "231e798",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/231e79811109963f51132c9ef474584403dfc3a0"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: model routing roles (Sonnet/Opus/Haiku/luna); sonar.cjs defaults lcov and excludes tests",
+      "hash": "2466051",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/24660517159dac6a29b33b3620e3d7b27be8fadf"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 117/118 commits",
+      "hash": "2a4c6a3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/2a4c6a30e8ab2368bb3122aa24584da7acdc9aa7"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(012): alert rules store",
+      "hash": "2cd2b34",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/2cd2b345f68c7f0df474dcf73afb53290ac792f3"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(127): cover calibration wizard and percentage control",
+      "hash": "2d338ab",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/2d338ab846dc135a459d0cba35a0cc99a98e0b60"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(devices): devices list page with search and filters (121)",
+      "hash": "30a28fe",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/30a28fed1f767d6f627cb10b2f293c6a72e10a1c"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: 119 ENDED",
+      "hash": "3440aed",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/3440aedaffea28bbc3b474611a94df2b6056e887"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 010 commit",
+      "hash": "39977a0",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/39977a0e74588a4af4c0e07aa6cc00cae3fd933b"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 012 commit",
+      "hash": "43a62dd",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/43a62dd03b9b869e823c2dc20e9872abaa4078cf"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(126): devices list reflects connect/disconnect live",
+      "hash": "43c6dbb",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/43c6dbb026759f84da9ab327274962cb9ccd2eef"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(117): device action feedback and settling state",
+      "hash": "45b2ba4",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/45b2ba45fefdcc91261c5dc71baf3ae4ab17841d"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(130): shared per-zone color palette",
+      "hash": "4731f59",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/4731f59a7619536b92d7757689c0e471de38479e"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 130 commit",
+      "hash": "4827992",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/48279924d323e28962ed4e27c68002d7a2710c2c"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 119 commit",
+      "hash": "4e8645f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/4e8645f14d7971cd766357d501b6cddba32f7f64"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 124-125 commits",
+      "hash": "50b228b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/50b228bf307f921df3362fcdb7bd344038a83f5f"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "125 telemetry-fixed-panels-toggle: fixed telemetry panels can be turned on/off",
+      "hash": "556a59f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/556a59f889630823113f89488251a0d88add857b"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 123 commit",
+      "hash": "5bac420",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/5bac420bb6ce49240ea2d0979847f8f54ad02a10"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 120-122 commits",
+      "hash": "5e28215",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/5e28215176c47ac193f39f5cf2444a8056bf7d71"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 011 commit",
+      "hash": "60ec579",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/60ec579c6bcc28d5a48a6fdfb2d5942fe0d4f763"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "fix(119): no page scroll on Home 3D, only the device list scrolls",
+      "hash": "672767d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/672767d278d89db6feb0e28473f4df2f91091de3"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(131): history ALL ROOMS shows every room plus total mean",
+      "hash": "67fd350",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/67fd3506fc91159ef44f17a0df51d84f23e71977"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: note backlog order",
+      "hash": "6bdd0ae",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/6bdd0ae25c161b4386d56cae1738f4b9711862b4"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 116 commit",
+      "hash": "6c248c9",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/6c248c953cd397dd93166ebf7653146068f7c0b3"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(010): cover calibration store",
+      "hash": "6ef042c",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/6ef042c980f1b86ef5274546392518f3bb9b5dd8"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "124 telemetry-chart-device-name: show device in chart cards",
+      "hash": "73a5237",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/73a52376acf64c630d303f73e011373c47cadf7a"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(116): device cards redesign",
+      "hash": "77c7b27",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/77c7b279aba4b96ad1f1e38a3aa6762410e01ddf"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 128 commit",
+      "hash": "782205b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/782205bd4a16be11a0548dab1589d40f3e1c908b"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "fix: make Home wrapper the containing block so overflow clip applies",
+      "hash": "7886b33",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/7886b3355f196337905c50565ca2c92303906f14"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(home): sidebar lists only interactive devices (120)",
+      "hash": "835679b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/835679b9905601afba77957ab1315c843e41fb1b"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 013 commit and plan features 014-020",
+      "hash": "907fd01",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/907fd0141309d34b896e3eaf35d9807d0d0c4b0a"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(013): postgres foundation in the compose stack",
+      "hash": "917e432",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/917e432fbf49edae6755c998251e9e87416a02c2"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "fix(ui): unknown cover not unavailable, hide non-device entities, filters toggle on home",
+      "hash": "a8c650f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a8c650f26f51004b9b8893ca9c0777def99e26e2"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(devices): list physical devices, entities go to detail (123)",
+      "hash": "aacbc56",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/aacbc56f37561dbdae6524ab859c7c0ec0ef9be8"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: 123 ENDED",
+      "hash": "aba6343",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/aba63434db1c3e20fae3beee8dd97b7111f52dcd"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(118): telemetry chart panel filters",
+      "hash": "af3ce3b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/af3ce3b88d6eef1b26f637e7cad6bce04d99011d"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: backlog 126-129 (live connection, cover calibration, alerts)",
+      "hash": "b1d5bf1",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/b1d5bf15c061a7e0575de463c28c5d7185feaae1"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "fix(entities): per-domain action allowlist, allow cover/lock/climate actions",
+      "hash": "c5e8be7",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/c5e8be7598cdbe71566d8b50bf3d5e28c241ed47"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "fix(layout): desktop breakpoint 1024px so landscape tablet uses desktop layout",
+      "hash": "c7e6f5a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/c7e6f5aaae8fb05f95db78cbcb8d30e70a9487f5"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 131 commit",
+      "hash": "cad9f85",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/cad9f852610439fe3d338e6a16d2599536442bf9"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 129 commit",
+      "hash": "d168e6f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/d168e6fc17d2fb529654fd3a9b99f1d1586197b1"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(129): alert engine and notification levels",
+      "hash": "df547f3",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/df547f3f101d57f36771ab7a2c957259e2fbe8f4"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(114): telemetry dashboard editor",
+      "hash": "e384a24",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/e384a245e8351baf4d3640acb084ef3423022f23"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 126 commit",
+      "hash": "f4ab76d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f4ab76d60fe17f6533ac7410c25b6303bbd6c9a2"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "feat(014): postgres document store for aliases, calibrations and alert rules",
+      "hash": "f71ad91",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/f71ad91e437763e7d9df82bf0d40f8a8ee1ed5bf"
+    },
+    {
+      "date": "2026-11-07",
+      "message": "chore: record 127 commit",
+      "hash": "fd8a071",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/fd8a0719ac2908a59e8dada5e974ce07b1f52f61"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "103 areas-dashboard: device panel on /, areas from GET /api/areas",
+      "hash": "0108070",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0108070d15421cb664366ae609c6815146157da4"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "0865b8f",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/0865b8f307ba06493aa33e8a0941746c1351829b"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: dev:host script",
+      "hash": "12fbbb8",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/12fbbb8563056dc74a63c7e772640870e1b7881c"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "102 api-client: typed HomeApi, live client, mode switch, HA status line",
+      "hash": "19df5c5",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/19df5c538b34cf36bcc2da94034f26afa65b648b"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "fix: history cursor is a slider, not a focusable img (sonar S6845)",
+      "hash": "1be2e71",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1be2e7114e9fe79eb38c5e9fccca3040b17a21d4"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "fix(115): focus rename input via effect, not autoFocus",
+      "hash": "1c34fc0",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1c34fc0e3b3f373a8d9f414d7b85b67f09fe54bb"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: add features 113-114, recharts in 112, sonar.cjs harness script",
+      "hash": "1cc44ae",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/1cc44ae8b04775e46b5697b0e05d830c0492917c"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "111 telemetry-view: KPI cards, ring gauges, session event feed on /telemetry",
+      "hash": "24b37e8",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/24b37e86332b8f55414b901fc84309fc9902fcc8"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "105 realtime-updates: SSE subscribe, reconnect backoff, stream merge and RECONNECTING header",
+      "hash": "25196c6",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/25196c68467b34de051041df9bd328ed39c69543"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: vitest coverage",
+      "hash": "29e455d",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/29e455d2697858ce2dcbbf042a7292ce159477e9"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(115): display names and inline aliases",
+      "hash": "33cab3a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/33cab3a135dfffdfa2676021d790dde1064a9581"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "test: alias api tests + docs",
+      "hash": "38c9ae4",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/38c9ae40c8b1e10cf615964f8d7f7c96c024c44c"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "38f58e0",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/38f58e0bd16952b8437b787b852db61636d225dd"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "112 telemetry-history: climate and power history charts",
+      "hash": "39d2a7a",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/39d2a7a77eb57aac742603fd7209f88b65e74e4c"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(002): list entities with domain and area filters",
+      "hash": "3ad28df",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/3ad28df19a96aa39841f6e8acccb08e8fd067847"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(005): real-time state stream over SSE",
+      "hash": "3c0fc76",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/3c0fc76668f38ddd9d035a032bb5e600ebb70c5e"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "113 live-sensor-charts: recharts live chart grid on /telemetry",
+      "hash": "3c719a0",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/3c719a0e9316437a3f9223ea52e289e91c6cfa6b"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "test: raise unit coverage",
+      "hash": "3fb5ed2",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/3fb5ed2fba369bac0a28131f2a2c54eaa94e3e81"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "test: unit tests for backend logic",
+      "hash": "41ce5d6",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/41ce5d6a02fae4ab0a35839a5f5952fd1f5bbeea"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: sonar cov exclusions flag",
+      "hash": "44e31ba",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/44e31ba10fef99a4726f08bd86a9c5b7637d5ed2"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: sonar cov exclusions flag",
+      "hash": "50d6984",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/50d69847ed54034571804ebd49c25588e195aa36"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "5399708",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/539970811314d4cc60347e7cb1c9783189ad2a04"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "008 entity-aliases: user-editable aliases on a JSON file store",
+      "hash": "6014d7c",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/6014d7cfab7c18a7a4ab30f67df66206fabbbd9a"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "65d8b74",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/65d8b74811edaea8a27c1aafbcf28f51b6b56602"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(001): Home Assistant client and status endpoint",
+      "hash": "65dc503",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/65dc503bff06e2b828d4e6caca2cb71c5d25f1a7"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "6638b87",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/6638b87294b8f4e80acd9f1c33e69894a47c4216"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: vitest unit tests + coverage",
+      "hash": "69238ee",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/69238ee34df077392cefd9424909f46fdf633786"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "006 deploy-dokploy: remove MySQL, production Docker + compose, README",
+      "hash": "76cd059",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/76cd059cdb2d47ff06be9870c4cdffe1546084b3"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(108): production Docker image for Dokploy",
+      "hash": "78a1e8e",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/78a1e8ef806828eabb912bb1d6cf6c5c7c7db131"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(003): control entities through HA services",
+      "hash": "7a9bdb1",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/7a9bdb123f9e994e306477f025cb63006e74a317"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "test: fix build typecheck in new unit tests",
+      "hash": "7c12628",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/7c126286bf66c0b6a314e2af0470dcd375cf31e3"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "fix: linear regexes (sonar S8786)",
+      "hash": "8e3e500",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/8e3e5009f21ad96c65d7c8e11763735e5788c163"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: import template baseline and dev harness",
+      "hash": "9e3d221",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/9e3d2216a92d3b223e0ab25df1c2e047ce9713da"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "109 design-tokens-and-shell: Stitch tokens and app shell",
+      "hash": "a018b67",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a018b67c3dc9c19760587f0a82ffc52a2fcf48e6"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "106 house-3d-view: procedural three.js house stage on / (lazy three chunk, room glow, labels, selection)",
+      "hash": "a6c579e",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/a6c579e9f050e97a0748a469a219ab8ad550cbac"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(107): electron shell",
+      "hash": "b5ca0ee",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/b5ca0ee5430b8de5580f13f5ccb611ffe7cbc426"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "ccbca29",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/ccbca29dec28354da513d467047a793254853724"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "d213cb4",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/d213cb452d55a99a90ad64a6807c63f4b5253738"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(007): entity state history from HA recorder",
+      "hash": "d46148c",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/d46148c9b25b2be9b4bfee5125f3e1865cc3d4ea"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "104 device-control: switch, slider, stepper and climate/cover/lock/scene controls",
+      "hash": "df1b383",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/df1b38348cd9e509cbb85f3475118a6cbfaaeefc"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "e17c0dc",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/e17c0dcd781fddd905468fcc0fdf938d7ff43fd3"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "fix: slider label accessible text (sonar S6853)",
+      "hash": "f4016dd",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f4016ddae79527d39dc612a5b3be08d57f3f867a"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: add sonar.cjs harness script and history updates",
+      "hash": "f557d40",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/f557d40cc831cd618a9d51533031a6285feb6cbc"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "110 mock-data-layer: in-browser HomeApi mock with scenarios",
+      "hash": "f6d60a6",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f6d60a6e081bc7358fa669d23e2a23bb3d100aaf"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "f8caf4c",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/f8caf4c7e4ac2f401a26929f4a4ca608f0a40670"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(004): list areas with entities",
+      "hash": "fb61dc3",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/fb61dc33535fe0a07b6960c7e7627bc7b855a196"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "101 template-cleanup: strip SaaS template to home panel base",
+      "hash": "fcab15b",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/fcab15b839cf35245e5b991225da85a885ad1641"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "009 entity-device-names: expose HA device name on normalized entities",
+      "hash": "fce132b",
+      "url": "https://github.com/hectorrdez/home-control-backend/commit/fce132b646b2e2c8c51edd3857adb60bcbdb731d"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "chore: history",
+      "hash": "fcf4286",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/fcf42860f780de4e01fb5b619581259e1f96e930"
+    },
+    {
+      "date": "2026-11-06",
+      "message": "feat(telemetry): side drawers for charts and event feed; hide unavailable devices in Home 3D",
+      "hash": "ff8e431",
+      "url": "https://github.com/hectorrdez/home-control-frontend/commit/ff8e43155174f9544829b374df30100292af9d4d"
+    }
+  ]
+}
