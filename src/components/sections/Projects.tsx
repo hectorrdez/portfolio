@@ -1,7 +1,7 @@
 import Card from "@components/cards/Card";
 import StringUtils from "@utils/StringUtils";
 import { useScrollReveal } from "@utils/useScrollReveal";
-import { ArrowRight, Bot, FolderGit2, Globe, type LucideIcon } from "lucide-react";
+import { ArrowRight, FolderGit2, Globe, type LucideIcon } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -42,7 +42,7 @@ const PROJECTS: ProjectDef[] = [
     category: "Web Comunitaria",
     filter: "web",
     description:
-      "Sitio web del Grupo Scout Nazaret 336 (San Vicente del Raspeig, Alicante): promueve sus valores educativos, organiza la logística de sus secciones por edad y centraliza reuniones, campamentos y proyectos de servicio comunitario.",
+      "Sitio web del Grupo Scout Nazaret 336 (San Vicente del Raspeig, Alicante): da a conocer sus valores educativos, sus secciones por edad y sus reuniones, campamentos y proyectos de servicio comunitario.",
     image: {
       kind: "screenshot",
       src: "/projects/nazaret336.png",
@@ -52,7 +52,7 @@ const PROJECTS: ProjectDef[] = [
     links: [
       {
         label: "Ver aplicación",
-        href: "https://prueba-nazaret.hectorrdez.es",
+        href: "https://nazaret336.org",
         icon: Globe,
       },
     ],
@@ -63,7 +63,7 @@ const PROJECTS: ProjectDef[] = [
     category: "Plataforma Ciudadana",
     filter: "web",
     description:
-      "Plataforma institucional de transparencia y participación ciudadana: portal de auditoría pública en tiempo real, programa de gobierno por tareas medibles y un módulo de reclutamiento técnico con currículum ciego.",
+      "Web de un proyecto de partido político. Muestra su programa de gobierno por tareas medibles y dos funciones propuestas, una auditoría pública y un currículum ciego para reclutamiento técnico, con datos de ejemplo.",
     image: {
       kind: "screenshot",
       src: "/projects/nexo.png",
@@ -74,23 +74,6 @@ const PROJECTS: ProjectDef[] = [
       {
         label: "Ver aplicación",
         href: "https://nexo.hectorrdez.es",
-        icon: Globe,
-      },
-    ],
-  },
-  {
-    slug: "mambo-bot-v2",
-    name: "Mambo Bot",
-    category: "Audio & Automatización",
-    filter: "herramientas",
-    description:
-      "Bot de música para Discord, self-hosted, con cola por servidor, modos de repetición, soporte de listas de YouTube y Spotify, control de acceso por rol de DJ y un dashboard web de estadísticas de uso.",
-    image: { kind: "icon", icon: Bot },
-    tags: ["TypeScript", "discord.js", "Node.js"],
-    links: [
-      {
-        label: "Ver dashboard",
-        href: "https://mambo.hectorrdez.es/dashboard",
         icon: Globe,
       },
     ],
@@ -125,7 +108,6 @@ const PROJECTS: ProjectDef[] = [
 
 // Entries from projects.data.ts already represented by a rich card above.
 const SLUGS_ALREADY_SHOWN = new Set([
-  "mambo-bot-v2",
   "edugreen",
   "nazaret336",
   "nexo",

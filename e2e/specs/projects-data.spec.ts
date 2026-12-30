@@ -3,7 +3,7 @@ import { isIP } from 'node:net';
 import { PROJECTS_DATA, PROJECT_CATEGORIES } from '../../src/data/projects.data';
 
 test('project data satisfies the catalogue requirements', () => {
-  expect(PROJECTS_DATA.length).toBeGreaterThanOrEqual(12);
+  expect(PROJECTS_DATA).toHaveLength(18);
   expect(new Set(PROJECTS_DATA.map((project) => project.slug)).size).toBe(PROJECTS_DATA.length);
 
   for (const project of PROJECTS_DATA) {
@@ -15,7 +15,9 @@ test('project data satisfies the catalogue requirements', () => {
     for (const field of ['comoFunciona', 'comoSeHizo'] as const) {
       expect(project[field]?.length ?? 0, `${project.slug}: ${field}`).toBeGreaterThan(0);
     }
-    expect(project.conclusionesAprobadas, project.slug).not.toBe(true);
+    if (project.conclusiones?.length) {
+      expect(project.conclusionesAprobadas, project.slug).toBe(true);
+    }
 
     for (const { url } of project.extraRepos ?? []) {
       expect(url, project.slug).toMatch(/^https:\/\/github\.com\/hectorrdez\//);
@@ -44,6 +46,19 @@ test('project data satisfies the catalogue requirements', () => {
   for (const category of ['ia', 'testing'] as const) {
     expect(PROJECTS_DATA.some((project) => project.categoria === category && project.destacado), category).toBe(true);
   }
+});
+
+test('reviewed project descriptions reflect their current scope', () => {
+  const project = (slug: string) => PROJECTS_DATA.find((item) => item.slug === slug);
+
+  const nexo = project('nexo');
+  expect(nexo).toBeDefined();
+  expect(JSON.stringify(nexo)).not.toMatch(/tiempo real/i);
+  expect(project('nazaret336')?.demoUrl).toBe('https://nazaret336.org');
+  expect(project('keyflow')?.resumen).toMatch(/\bbots?\b/i);
+  expect(project('keyflow')?.resumen).toMatch(/email marketing/i);
+  expect(project('scouttech-testing-fw')?.resumen)
+    .toMatch(/Android[^.!?]*en desarrollo|en desarrollo[^.!?]*Android/i);
 });
 
 test('refreshed catalogue respects repository visibility and exclusions', () => {

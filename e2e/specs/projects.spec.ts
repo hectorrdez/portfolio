@@ -45,20 +45,20 @@ test("new private project cards link only to their project pages", async ({ page
   }
 });
 
-test("projects section lists 21 projects and preserves the original access links", async ({
+test("projects section lists 18 projects and exposes their access links", async ({
   page,
 }) => {
   await page.goto("/");
   const section = page.locator("section#proyectos");
   await section.scrollIntoViewIfNeeded();
-  await expect(section.getByRole("article")).toHaveCount(21);
+  await expect(section.getByRole("article")).toHaveCount(18);
 
   await expect(
     section.getByRole("heading", { level: 3, name: "Nazaret336" }),
   ).toBeVisible();
   await expect(
     section.getByRole("link", { name: "Ver aplicación: Nazaret336" }),
-  ).toHaveAttribute("href", "https://prueba-nazaret.hectorrdez.es");
+  ).toHaveAttribute("href", "https://nazaret336.org");
 
   await expect(
     section.getByRole("heading", { level: 3, name: "Nexo" }),
@@ -67,12 +67,8 @@ test("projects section lists 21 projects and preserves the original access links
     section.getByRole("link", { name: "Ver aplicación: Nexo" }),
   ).toHaveAttribute("href", "https://nexo.hectorrdez.es");
 
-  await expect(
-    section.getByRole("heading", { level: 3, name: "Mambo Bot" }),
-  ).toBeVisible();
-  await expect(
-    section.getByRole("link", { name: "Ver dashboard: Mambo Bot" }),
-  ).toHaveAttribute("href", "https://mambo.hectorrdez.es/dashboard");
+  await expect(section.getByRole("article", { name: "Nexo", exact: true }))
+    .not.toContainText(/tiempo real/i);
 
   await expect(
     section.getByRole("heading", { level: 3, name: "EduGreen" }),

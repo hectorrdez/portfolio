@@ -60,6 +60,9 @@ for (const project of PROJECTS_DATA) {
     await expect(main).toHaveCount(1);
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(main.getByRole("heading", { level: 1, name: project.titulo, exact: true })).toBeVisible();
+    if (project.conclusiones?.length) {
+      await expect(main.getByRole("heading", { name: "Conclusiones", exact: true })).toBeVisible();
+    }
     if (hasCommitHistory(project.slug)) {
       await expect(main.getByRole("heading", { level: 2, name: "Historial de commits", exact: true })).toBeVisible();
     }
@@ -92,6 +95,35 @@ test("project links update metadata and returning restores landing metadata", as
   await expect(page).toHaveURL("/#proyectos");
   expect(await readMetadata(page)).toEqual(landingMetadata);
   expect(await page.evaluate(() => performance.timeOrigin)).toBe(timeOrigin);
+});
+
+test("retired projects are absent from the catalogue, landing and sitemap", async ({ page, request }) => {
+  await page.goto("/#proyectos");
+  const section = page.locator("section#proyectos");
+  await expect(section.getByRole("article")).toHaveCount(18);
+  const sitemap = await request.get("/sitemap.xml");
+  expect(sitemap.ok()).toBe(true);
+  const xml = await sitemap.text();
+  const retiredProjects = [
+    ["mambo-bot-v2", "Mambo Bot v2"],
+    ["my-local-ai-implementation", "Implementación local de IA"],
+    ["claude-code-mods", "Mods para Claude Code"],
+  ] as const;
+
+  for (const [slug, title] of retiredProjects) {
+    expect(PROJECTS_DATA.some((project) => project.slug === slug), slug).toBe(false);
+    await expect(section.getByRole("article", { name: title, exact: true, includeHidden: true })).toHaveCount(0);
+    expect(xml).not.toContain(`/proyectos/${slug}`);
+  }
+
+  for (const [slug] of retiredProjects) {
+    await page.goto(`/proyectos/${slug}`);
+    await expect(page.getByRole("main").getByRole("heading", {
+      level: 1,
+      name: "Proyecto no encontrado",
+      exact: true,
+    })).toBeVisible();
+  }
 });
 
 test("unknown project adds noindex until returning to the landing", async ({ page }) => {

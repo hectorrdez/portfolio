@@ -4,8 +4,8 @@ import type { ProjectData } from '../projects.data';
 export type ProjectPageContent = Required<
   Pick<ProjectData, 'problema' | 'objetivo' | 'comoFunciona' | 'comoSeHizo' | 'conclusiones'>
 > & {
-  /** Se cambia a true solo cuando el usuario revisa y aprueba las conclusiones. */
-  conclusionesAprobadas: false;
+  /** True: el usuario ha revisado y aprobado las conclusiones, así que se muestran en la subpágina. */
+  conclusionesAprobadas: boolean;
 };
 
 type Block = { titulo: string; texto: string };
@@ -30,6 +30,6 @@ export function page(
       { titulo: 'Limitaciones actuales', texto: limitaciones },
       { titulo: 'Próximos pasos', texto: siguientes },
     ],
-    conclusionesAprobadas: false,
+    conclusionesAprobadas: true,
   };
 }

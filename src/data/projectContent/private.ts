@@ -22,25 +22,6 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
     ],
   ),
 
-  'claude-code-mods': page(
-    'En sesiones largas no se ve bien qué hacen los agentes ni cuánto uso y contexto quedan.',
-    'Mostrar esa información dentro de Claude Code y automatizar las tareas repetitivas.',
-    [
-      ['Instalar', 'Los mods se publican en un marketplace propio y se instalan uno a uno.'],
-      ['Ver la sesión', 'Paneles y barras muestran agentes, uso y contexto.'],
-      ['Automatizar', 'Se limpia la conversación cuando toca, se elige modelo por subagente y se mejoran prompts.'],
-    ],
-    [
-      ['Siete mods', 'Plugins', 'Cada mod es independiente, así que se puede instalar solo el que hace falta.'],
-      ['Límite de uso', 'Skill', 'Con una skill opcional se fija un tope de uso y se ve junto al consumo.'],
-    ],
-    [
-      'Tener los límites a la vista ayuda a decidir qué modelo usar y cuándo parar.',
-      'Solo sirven para Claude Code. El resumen al limpiar depende de tener el harness en el proyecto.',
-      'Sin definir. Una opción es reducir las dependencias entre mods y skills.',
-    ],
-  ),
-
   'scouttech-ecosistema': page(
     'La gestión de un grupo scout se reparte entre hojas de cálculo, mensajes y herramientas sueltas.',
     'Una cuenta central para varias aplicaciones: gestión de socios, actividades, mapa, analítica y transporte.',
@@ -91,14 +72,14 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
       ['Revisar y limpiar', 'Se generan informes y se borran los datos creados por las pruebas.'],
     ],
     [
-      ['Dos drivers, un runner', 'Cucumber', 'Cucumber maneja Playwright para web y Appium para Android.'],
+      ['Dos drivers, un runner', 'Cucumber', 'Cucumber maneja Playwright para la web. El driver de Appium para Android está en desarrollo.'],
       ['Capas', 'Page Object', 'Los pasos solo orquestan. La lógica de interfaz vive en páginas y componentes.'],
       ['Herramientas propias', 'Tooling', 'Un visor de pasos y un mapeador de pantallas ayudan a escribir pruebas.'],
       ['Ejecución programada', 'Jenkins', 'Pipelines lanzan las pruebas contra el entorno de preproducción.'],
     ],
     [
       'En un entorno compartido, las pruebas deben leer por defecto y borrar solo lo que han creado.',
-      'La parte Android está preparada, pero los escenarios actuales son de web.',
+      'Las pruebas Android con Appium están en desarrollo. Los escenarios actuales son de web.',
       'Escribir los primeros escenarios para Android.',
     ],
   ),
@@ -124,23 +105,23 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
   ),
 
   keyflow: page(
-    'Las inmobiliarias necesitan automatizar procesos y dejar registro fiable de sus ventas.',
-    'Una plataforma para inmobiliarias con web, API central y componentes propios, más plantillas para arrancar nuevas aplicaciones.',
+    'Las inmobiliarias necesitan automatizar procesos y gestiones, y dejar un registro fiable de sus ventas.',
+    'Una plataforma para inmobiliarias con web de email marketing, un bot que acompaña a los leads, un bot para agentes y dueños de agencia, y una API central. Está en construcción.',
     [
       ['La agencia entra', 'Desde su área privada gestiona perfil, licencia y automatizaciones.'],
-      ['Se registran las ventas', 'La API central guarda los eventos y mantiene una auditoría.'],
-      ['Se factura y se consulta', 'El panel muestra ventas, facturas e historial de cambios.'],
+      ['Campañas y leads', 'La web permite enviar campañas de email marketing, y un bot de soporte acompaña a los leads.'],
+      ['Agentes y dueños', 'Un bot para agentes y dueños de agencia les ayuda con su día a día, y la API registra las ventas y las facturas.'],
     ],
     [
+      ['Web de email marketing', 'React', 'Herramientas de campañas de correo para las agencias. En construcción.'],
+      ['Bots', 'En construcción', 'Un bot de soporte para leads y un bot para agentes y dueños de agencia.'],
       ['API central', 'Express', 'TypeScript, Express y MySQL, con licencias, auditoría, disputas y facturas.'],
-      ['Librería de UI', 'React', 'Componentes propios sin lógica de negocio.'],
-      ['Plantillas', 'Scaffold', 'Frontend y backend inmobiliarios genéricos, con datos ficticios.'],
       ['Calidad', 'Testing', 'Repositorios de pruebas aparte y pipelines de Jenkins.'],
     ],
     [
       'En un registro de ventas es mejor corregir con un apunte nuevo que sobrescribir el anterior.',
-      'No hay integración con una pasarela de pago concreta.',
-      'Elegir la pasarela de pago y desarrollar las automatizaciones.',
+      'Los bots y el email marketing no están terminados. No hay integración con una pasarela de pago concreta.',
+      'Terminar el email marketing y los bots, y elegir la pasarela de pago.',
     ],
   ),
 
@@ -162,26 +143,6 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
       'Poder cambiar entre datos simulados y reales permite avanzar el frontend sin esperar a la API.',
       'Parte del panel todavía funciona con datos de demostración.',
       'Conectar el resto de secciones con la API.',
-    ],
-  ),
-
-  'mambo-bot-v2': page(
-    'Poner música en un canal de voz de Discord debería ser cosa de un comando.',
-    'Un bot propio con cola, listas y control de quién puede usarlo.',
-    [
-      ['Pedir una canción', 'Se escribe un comando con un enlace o una búsqueda de YouTube o Spotify.'],
-      ['Gestionar la cola', 'Se puede pausar, saltar, repetir, mezclar y reordenar con comandos y botones.'],
-      ['Controlar y consultar', 'Un rol de DJ limita los comandos y un panel web muestra el uso.'],
-    ],
-    [
-      ['Bot', 'discord.js', 'TypeScript y discord.js con comandos de barra.'],
-      ['Audio', 'yt-dlp', 'yt-dlp y ffmpeg obtienen y reproducen el audio.'],
-      ['Despliegue', 'Docker', 'Se ejecuta en un servidor propio con Docker.'],
-    ],
-    [
-      'Depender de una fuente externa obliga a mantener al día la herramienta de descarga.',
-      'La cola y el rol de DJ se guardan en memoria y se pierden al reiniciar.',
-      'Guardar la configuración de cada servidor de forma persistente.',
     ],
   ),
 
@@ -228,7 +189,7 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
 
   nazaret336: page(
     'La información del grupo estaba sobre todo en redes sociales y costaba encontrarla de un vistazo.',
-    'Una web informativa que presente el grupo, sus secciones, sus actividades y cómo unirse.',
+    'Una web informativa que presente el grupo, sus secciones, sus actividades y cómo unirse. La base la construí yo; ahora la gestionan otras dos personas del grupo.',
     [
       ['Conocer el grupo', 'Páginas sobre quiénes son, cómo se organizan y sus secciones por edad.'],
       ['Ver las actividades', 'Reuniones, acampadas, campamento de verano y servicio a la comunidad.'],
@@ -248,10 +209,10 @@ export const PRIVATE_CONTENT: Record<string, ProjectPageContent> = {
 
   nexo: page(
     'La información sobre la gestión pública suele ser difícil de entender y de comprobar.',
-    'Una propuesta de portal ciudadano: programa por tareas medibles, transparencia y currículum ciego.',
+    'La web de un proyecto de partido político: programa por tareas medibles, y auditoría pública y currículum ciego como propuestas, con datos de ejemplo.',
     [
       ['Explorar el programa', 'Cada tarea plantea un problema, una propuesta y una métrica. Se puede filtrar y buscar.'],
-      ['Ver la transparencia', 'Paneles y consultas ciudadanas muestran cómo se presentarían las cuentas y los resultados.'],
+      ['Ver la transparencia', 'Paneles y consultas muestran, con datos de ejemplo, cómo se presentarían las cuentas y los resultados.'],
       ['Participar', 'Los formularios de talento y donación están visibles, pero marcados como no disponibles.'],
     ],
     [

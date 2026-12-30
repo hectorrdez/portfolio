@@ -84,17 +84,6 @@ const PROJECTS_BASE: ProjectData[] = [
     repoUrl: `${GITHUB_BASE}/edugreen`,
   },
   {
-    slug: 'my-local-ai-implementation',
-    titulo: 'Implementación local de IA',
-    resumen:
-      'Implementación de un entorno de inteligencia artificial que se ejecuta en local, con scripts de arranque en Batchfile.',
-    stack: ['Batchfile'],
-    categoria: 'ia',
-    destacado: false,
-    repoUrl: `${GITHUB_BASE}/my-local-ai-implementation`,
-  },
-
-  {
     slug: 'dragon-tui',
     titulo: 'dragon-tui',
     resumen:
@@ -135,23 +124,6 @@ const PROJECTS_BASE: ProjectData[] = [
     },
   },
   {
-    slug: 'claude-code-mods',
-    titulo: 'Mods para Claude Code',
-    resumen:
-      'Siete mods para la interfaz de Claude Code: panel de agentes, medidores de uso, barra de contexto, auto-clear y mejora de prompts.',
-    stack: ['Claude Code'],
-    categoria: 'ia',
-    destacado: true,
-    caseStudy: {
-      problema:
-        'Durante las sesiones de trabajo era difícil saber el estado de los agentes, cuánto uso quedaba o cuánto contexto se había consumido.',
-      solucion:
-        'Un conjunto de mods que muestran en pantalla el panel de agentes, el medidor de uso en ventanas de 5 horas y 7 días, la barra de contexto y un auto-clear, además de una ayuda para mejorar prompts.',
-      resultado:
-        'Visibilidad continua del estado de la sesión, con menos interrupciones para revisar límites y contexto.',
-    },
-  },
-  {
     slug: 'scouttech-ecosistema',
     titulo: 'Ecosistema ScoutTech',
     resumen:
@@ -189,7 +161,7 @@ const PROJECTS_BASE: ProjectData[] = [
     slug: 'scouttech-testing-fw',
     titulo: 'Framework de testing ScoutTech',
     resumen:
-      'Framework BDD con escenarios en Gherkin en español que cubre web con Playwright y Android con Appium y Cucumber.',
+      'Framework BDD con escenarios en Gherkin en español que cubre la web con Playwright. Las pruebas Android con Appium están en desarrollo.',
     stack: ['Gherkin', 'Playwright', 'Appium', 'Cucumber'],
     categoria: 'testing',
     destacado: true,
@@ -197,9 +169,9 @@ const PROJECTS_BASE: ProjectData[] = [
       problema:
         'Los escenarios de prueba para web y móvil se escribían por separado, con lenguajes y herramientas distintas, lo que dificultaba mantenerlos alineados.',
       solucion:
-        'Un framework BDD único con escenarios en Gherkin en español, ejecutados sobre Playwright para la web y sobre Appium con Cucumber para Android.',
+        'Un framework BDD con escenarios en Gherkin en español, ejecutados sobre Playwright para la web. Las pruebas Android con Appium y Cucumber están en desarrollo.',
       resultado:
-        'Una misma forma de describir el comportamiento esperado para web y móvil, legible también para perfiles no técnicos.',
+        'La web ya se prueba con escenarios legibles también para perfiles no técnicos; el móvil sigue en desarrollo.',
     },
   },
   {
@@ -223,17 +195,17 @@ const PROJECTS_BASE: ProjectData[] = [
     slug: 'keyflow',
     titulo: 'Keyflow',
     resumen:
-      'Ecosistema de scaffold con frontend, backend, gateway y pruebas para arrancar aplicaciones completas.',
-    stack: ['Frontend', 'Backend', 'Gateway', 'Testing'],
+      'Plataforma en construcción para automatizar procesos y gestiones de inmobiliarias: una web con herramientas de email marketing, un bot de soporte que acompaña a los leads y un bot para agentes y dueños de agencia.',
+    stack: ['React', 'Express', 'TypeScript', 'MySQL', 'Jenkins'],
     categoria: 'web',
     destacado: false,
     caseStudy: {
       problema:
-        'Cada nueva aplicación repetía la misma estructura de frontend, backend y acceso a servicios, con el coste de montarla desde cero.',
+        'Las inmobiliarias necesitan automatizar procesos y gestiones, y dejar un registro fiable de sus ventas.',
       solucion:
-        'Un scaffold que separa frontend y backend, añade un gateway común y deja las pruebas preparadas desde el inicio.',
+        'Una plataforma con una web de email marketing, un bot de soporte que acompaña a los leads, un bot para agentes y dueños de agencia y una API central con licencias, auditoría y facturas.',
       resultado:
-        'Un punto de partida reutilizable para nuevos proyectos con la misma arquitectura base.',
+        'Proyecto en construcción: los bots y el email marketing aún no están terminados, así que todavía no hay resultados que medir.',
     },
   },
   {
@@ -251,23 +223,6 @@ const PROJECTS_BASE: ProjectData[] = [
         'Un frontend web conectado a una API propia, respaldado por pruebas automatizadas sobre sus flujos principales.',
       resultado:
         'Una base web y de API mantenible, con cobertura de pruebas sobre los flujos clave.',
-    },
-  },
-  {
-    slug: 'mambo-bot-v2',
-    titulo: 'Mambo Bot v2',
-    resumen:
-      'Bot de música para Discord desarrollado en TypeScript con discord.js.',
-    stack: ['TypeScript', 'discord.js'],
-    categoria: 'herramientas',
-    destacado: false,
-    caseStudy: {
-      problema:
-        'Los servidores de Discord necesitaban reproducir música de forma sencilla desde comandos del propio chat.',
-      solucion:
-        'Un bot escrito en TypeScript sobre discord.js que gestiona los comandos de reproducción musical.',
-      resultado:
-        'Una herramienta de música para servidores de Discord, con código tipado y mantenible.',
     },
   },
   {
@@ -308,16 +263,16 @@ const PROJECTS_BASE: ProjectData[] = [
     slug: 'nazaret336',
     titulo: 'Nazaret336',
     resumen:
-      'Sitio web del Grupo Scout Nazaret 336 (San Vicente del Raspeig, Alicante): promueve sus valores educativos, organiza la logística de sus secciones por edad y centraliza reuniones, campamentos y proyectos de servicio comunitario.',
+      'Sitio web del Grupo Scout Nazaret 336 (San Vicente del Raspeig, Alicante): da a conocer sus valores educativos, sus secciones por edad y sus reuniones, campamentos y proyectos de servicio comunitario.',
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     categoria: 'web',
     destacado: false,
-    demoUrl: 'https://prueba-nazaret.hectorrdez.es',
+    demoUrl: 'https://nazaret336.org',
     caseStudy: {
       problema:
         'El grupo scout necesitaba una web que diera a conocer sus valores educativos, sus secciones por edad y cómo unirse.',
       solucion:
-        'Un sitio web informativo que presenta cada sección por edad, las actividades del grupo y las vías de contacto.',
+        'Un sitio web informativo que presenta cada sección por edad, las actividades del grupo y las vías de contacto. La base la construí yo; ahora la gestionan otras dos personas del grupo.',
       resultado:
         'La información del grupo, sus secciones y sus actividades se puede consultar desde un único sitio.',
     },
@@ -326,7 +281,7 @@ const PROJECTS_BASE: ProjectData[] = [
     slug: 'nexo',
     titulo: 'Nexo',
     resumen:
-      'Plataforma institucional de transparencia y participación ciudadana: portal de auditoría pública en tiempo real, programa de gobierno por tareas medibles y un módulo de reclutamiento técnico con currículum ciego.',
+      'Web de un proyecto de partido político. Muestra su programa de gobierno por tareas medibles y dos funciones propuestas, una auditoría pública y un currículum ciego para reclutamiento técnico, con datos de ejemplo.',
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Zustand'],
     categoria: 'web',
     destacado: false,
@@ -335,7 +290,7 @@ const PROJECTS_BASE: ProjectData[] = [
       problema:
         'Hacía falta una propuesta de plataforma institucional que explicara con claridad la gestión pública y la participación ciudadana.',
       solucion:
-        'Un portal con programa de gobierno por tareas medibles, paneles de transparencia con datos de ejemplo y un módulo de currículum ciego aún no habilitado.',
+        'Un portal con el programa de gobierno por tareas medibles y las propuestas de auditoría pública y currículum ciego, mostradas con datos de ejemplo.',
       resultado:
         'El programa se puede consultar desde la web y las funciones simuladas o pendientes aparecen señaladas.',
     },

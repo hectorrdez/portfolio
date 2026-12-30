@@ -83,25 +83,6 @@ export const PUBLIC_CONTENT: Record<string, ProjectPageContent> = {
     ],
   ),
 
-  'my-local-ai-implementation': page(
-    'Usar modelos de IA en el propio equipo exige recordar varios comandos de Docker y de Ollama.',
-    'Levantar un entorno de IA local y manejarlo con scripts sencillos.',
-    [
-      ['Configurar', 'Un script añade la carpeta al PATH para usar los comandos desde cualquier terminal.'],
-      ['Arrancar', 'Docker Compose levanta Ollama y Open WebUI.'],
-      ['Gestionar modelos', 'Otros scripts instalan, listan y borran modelos.'],
-    ],
-    [
-      ['Servicios', 'Docker', 'Ollama ejecuta los modelos con la GPU NVIDIA y Open WebUI da la interfaz web.'],
-      ['Comandos', 'Batch', 'Scripts de Windows para arrancar, parar, reiniciar y limpiar.'],
-    ],
-    [
-      'Unos pocos scripts bastan para que un entorno local sea cómodo de usar.',
-      'Los scripts son para Windows y la configuración espera una GPU NVIDIA.',
-      'Documentar la instalación en un README.',
-    ],
-  ),
-
   'dragon-tui': page(
     'Trabajar con varios agentes de IA significa saltar entre terminales y perder de vista qué hace cada uno.',
     'Manejar varias conversaciones con distintos agentes desde una sola pantalla de terminal.',
