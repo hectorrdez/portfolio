@@ -22,6 +22,8 @@ export interface ProjectData {
   categoria: ProjectCategory;
   destacado: boolean;
   repoUrl?: string;
+  /** Repositorios públicos adicionales cuando el proyecto tiene más de uno. */
+  extraRepos?: { label: string; url: string }[];
   caseStudy?: ProjectCaseStudy;
 }
 
@@ -78,6 +80,28 @@ export const PROJECTS_DATA: ProjectData[] = [
     categoria: 'ia',
     destacado: false,
     repoUrl: `${GITHUB_BASE}/my-local-ai-implementation`,
+  },
+
+  {
+    slug: 'dragon-tui',
+    titulo: 'dragon-tui',
+    resumen:
+      'Interfaz de terminal para Windows que orquesta varios agentes de IA desde una sola pantalla, con sesiones persistentes y panel de agentes en vivo. En fase alfa.',
+    stack: ['Rust', 'Ratatui'],
+    categoria: 'ia',
+    destacado: true,
+    repoUrl: `${GITHUB_BASE}/dragon-tui`,
+  },
+  {
+    slug: 'home-control',
+    titulo: 'Control del hogar',
+    resumen:
+      'Panel de hogar inteligente con vista 3D de la casa, control de dispositivos y telemetría en vivo, sobre una API propia delante de Home Assistant.',
+    stack: ['React 19', 'Express', 'TypeScript', 'PostgreSQL', 'Home Assistant'],
+    categoria: 'herramientas',
+    destacado: false,
+    repoUrl: `${GITHUB_BASE}/home-control-frontend`,
+    extraRepos: [{ label: 'Ver API', url: `${GITHUB_BASE}/home-control-backend` }],
   },
 
   // ---------- Privados (caso de estudio, sin enlace) ----------
@@ -201,23 +225,6 @@ export const PROJECTS_DATA: ProjectData[] = [
     },
   },
   {
-    slug: 'home-control',
-    titulo: 'Control del hogar',
-    resumen:
-      'Aplicación para controlar el hogar con frontend, backend y pruebas automatizadas.',
-    stack: ['Frontend', 'Backend', 'Testing'],
-    categoria: 'herramientas',
-    destacado: false,
-    caseStudy: {
-      problema:
-        'Gestionar los dispositivos del hogar desde varias aplicaciones dispersas resultaba incómodo y poco fiable.',
-      solucion:
-        'Una aplicación web con frontend y backend propios para centralizar el control de los dispositivos, con pruebas automatizadas que protegen su comportamiento.',
-      resultado:
-        'Un panel único para el control del hogar, mantenible gracias a sus pruebas.',
-    },
-  },
-  {
     slug: 'auraestates',
     titulo: 'Auraestates',
     resumen:
@@ -249,6 +256,57 @@ export const PROJECTS_DATA: ProjectData[] = [
         'Un bot escrito en TypeScript sobre discord.js que gestiona los comandos de reproducción musical.',
       resultado:
         'Una herramienta de música para servidores de Discord, con código tipado y mantenible.',
+    },
+  },
+  {
+    slug: 'jarvis-agent',
+    titulo: 'Jarvis Agent',
+    resumen:
+      'Backend de un asistente personal: notas, recordatorios y lectura y escritura de bóvedas de notas, conectado a un agente de IA.',
+    stack: ['TypeScript', 'Express', 'MySQL', 'Docker'],
+    categoria: 'ia',
+    destacado: false,
+    caseStudy: {
+      problema:
+        'Un agente de IA no puede gestionar notas ni recordatorios personales sin una API que le dé acceso controlado a ellos.',
+      solucion:
+        'Una API en Express y TypeScript organizada por módulos de dominio, con skills que el agente usa para crear recordatorios y trabajar con las bóvedas de notas.',
+      resultado:
+        'Las notas y los recordatorios se gestionan conversando con el agente desde una infraestructura propia.',
+    },
+  },
+  {
+    slug: 'mc-nazaret',
+    titulo: 'Servidor Minecraft Nazaret',
+    resumen:
+      'Servidor de Minecraft para el grupo con web de jugadores conectados, tiempo de juego diario y eventos, sobre una API propia.',
+    stack: ['React', 'Express', 'MySQL', 'Docker', 'Bruno', 'Playwright'],
+    categoria: 'web',
+    destacado: false,
+    caseStudy: {
+      problema:
+        'Un servidor compartido necesita controlar el tiempo de juego diario y dar visibilidad de quién está conectado y qué evento hay activo.',
+      solucion:
+        'Una API en Express que se comunica con el servidor por RCON, una web que muestra jugadores, tiempos y eventos, y repositorios de pruebas de API y end-to-end.',
+      resultado:
+        'El estado del servidor se consulta desde la web y sus reglas de tiempo se aplican desde un backend propio.',
+    },
+  },
+  {
+    slug: 'custom-wallpaper',
+    titulo: 'Custom Wallpaper',
+    resumen:
+      'Fondo animado para un monitor secundario que muestra en vivo CPU, GPU, RAM, red y música del PC.',
+    stack: ['Rust', 'WebSocket', 'JavaScript', 'Wallpaper Engine'],
+    categoria: 'herramientas',
+    destacado: false,
+    caseStudy: {
+      problema:
+        'Vigilar la temperatura y la carga del equipo obligaba a abrir herramientas que tapan lo que se está haciendo.',
+      solucion:
+        'Un agente en Rust que lee los sensores y publica el estado en un WebSocket local, y un fondo web que lo pinta en el monitor pequeño.',
+      resultado:
+        'Las métricas del equipo están siempre a la vista sin ocupar la pantalla principal.',
     },
   },
 ];

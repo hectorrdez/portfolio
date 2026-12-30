@@ -63,6 +63,18 @@ export default function ProjectDataCard({ project, index }: ProjectDataCardProps
               Repositorio privado
             </span>
           )}
+          {project.extraRepos?.map((repo) => (
+            <a
+              key={repo.url}
+              href={repo.url}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-1.5 font-mono text-code-md text-on-surface-variant bg-surface-container-high rounded-lg px-3 py-1.5 min-h-11 hover:bg-surface-container-highest hover:text-on-surface transition-colors duration-200"
+            >
+              <ExternalLink size={16} aria-hidden />
+              {`${repo.label}: ${project.titulo}`}
+            </a>
+          ))}
           {caseStudy && (
             <button
               type="button"

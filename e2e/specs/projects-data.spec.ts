@@ -8,6 +8,10 @@ test('project data satisfies the catalogue requirements', () => {
   for (const project of PROJECTS_DATA) {
     expect(PROJECT_CATEGORIES, project.slug).toContain(project.categoria);
 
+    for (const { url } of project.extraRepos ?? []) {
+      expect(url, project.slug).toMatch(/^https:\/\/github\.com\/hectorrdez\//);
+    }
+
     if (project.repoUrl !== undefined) {
       expect(project.repoUrl, project.slug).toMatch(/^https:\/\/github\.com\/hectorrdez\//);
     } else {
@@ -25,5 +29,21 @@ test('project data satisfies the catalogue requirements', () => {
 
   for (const category of ['ia', 'testing'] as const) {
     expect(PROJECTS_DATA.some((project) => project.categoria === category && project.destacado), category).toBe(true);
+  }
+});
+
+test('refreshed catalogue respects repository visibility and exclusions', () => {
+  for (const slug of ['jarvis-agent', 'mc-nazaret', 'custom-wallpaper']) {
+    const project = PROJECTS_DATA.find((project) => project.slug === slug);
+    expect(project, slug).toBeDefined();
+    expect(project?.repoUrl, slug).toBeUndefined();
+  }
+
+  expect(PROJECTS_DATA.find((project) => project.slug === 'dragon-tui')?.repoUrl)
+    .toBe('https://github.com/hectorrdez/dragon-tui');
+
+  const slugs = PROJECTS_DATA.map((project) => project.slug);
+  for (const slug of ['arbol-genealogico', 'tinder-automation', 'jira-helper']) {
+    expect(slugs).not.toContain(slug);
   }
 });

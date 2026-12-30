@@ -1,12 +1,51 @@
 import { expect, test } from "@playwright/test";
 
-test("projects section lists 17 projects and preserves the original access links", async ({
+test("new projects appear in their category filters", async ({ page }) => {
+  await page.goto("/");
+  const section = page.locator("section#proyectos");
+  const filters = section.getByRole("group", { name: "Filtrar proyectos por categoría" });
+
+  for (const [category, names] of [
+    ["IA", ["dragon-tui", "Jarvis Agent"]],
+    ["Web", ["Servidor Minecraft Nazaret"]],
+    ["Herramientas", ["Custom Wallpaper"]],
+  ] as const) {
+    await filters.getByRole("button", { name: category, exact: true }).click();
+    for (const name of names) {
+      await expect(section.getByRole("article", { name, exact: true })).toBeVisible();
+    }
+  }
+});
+
+test("Control del hogar links to both public repositories", async ({ page }) => {
+  await page.goto("/");
+  const card = page.locator("section#proyectos").getByRole("article", {
+    name: "Control del hogar",
+    exact: true,
+  });
+  await expect(card.getByRole("link", { name: "Ver repositorio: Control del hogar", exact: true }))
+    .toHaveAttribute("href", "https://github.com/hectorrdez/home-control-frontend");
+  await expect(card.getByRole("link", { name: "Ver API: Control del hogar", exact: true }))
+    .toHaveAttribute("href", "https://github.com/hectorrdez/home-control-backend");
+});
+
+test("new private project cards have no links", async ({ page }) => {
+  await page.goto("/");
+  const section = page.locator("section#proyectos");
+  for (const name of ["Jarvis Agent", "Servidor Minecraft Nazaret", "Custom Wallpaper"]) {
+    const card = section.getByRole("article", { name, exact: true });
+    await expect(card).toBeVisible();
+    await expect(card.getByRole("link", { includeHidden: true })).toHaveCount(0);
+  }
+});
+
+test("projects section lists 21 projects and preserves the original access links", async ({
   page,
 }) => {
   await page.goto("/");
-  const section = page.locator("#proyectos");
+  const section = page.locator("section#proyectos");
   await section.scrollIntoViewIfNeeded();
-  await expect(section.getByRole("article")).toHaveCount(17);
+  await expect(section.getByRole("article")).toHaveCount(21);
 
   await expect(
     section.getByRole("heading", { level: 3, name: "Nazaret336" }),
