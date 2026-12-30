@@ -103,3 +103,10 @@ The only stateful UI is the dark-mode toggle (persisted) and scroll-reveal anima
   Los CTAs son claros y directos ("Descargar CV", "Contactar"), no genéricos ("Haz clic aquí").
 - Technical/diagnostic copy (terminal widgets, metric tiles, tech tags) can lean into the "dev tool"
   voice the redesign introduces, but must stay truthful — see the a11y rule above.
+
+## Project subpage (feature 034)
+Reference layout: `stitch_project_pages/` (see notes.md for deviations). Order: back link, hero
+(status pill, H1, summary, tech tags, repo CTA), problema/objetivo (2 cols), cómo funciona (numbered
+steps), cómo se hizo (divided list), commit history (stat tiles, chart, type breakdown, timeline),
+conclusiones (3 cards), previous/next project. Single column below `md`. A section with no content is
+not rendered.

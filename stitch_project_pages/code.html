@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>dragon-tui — Caso de estudio | Portafolio de Ingeniería</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#334f00",
+            "secondary-fixed-dim": "#4edea3",
+            "on-secondary-container": "#00311f",
+            "primary-fixed": "#d8e2ff",
+            "background": "#0b1326",
+            "on-error": "#690005",
+            "on-tertiary-container": "#1c2f00",
+            "on-error-container": "#ffdad6",
+            "on-secondary": "#003824",
+            "on-background": "#dae2fd",
+            "on-primary": "#002e6a",
+            "error-container": "#93000a",
+            "on-secondary-fixed-variant": "#005236",
+            "tertiary-fixed": "#b2f746",
+            "on-primary-fixed": "#001a42",
+            "tertiary-container": "#6ba000",
+            "on-surface": "#dae2fd",
+            "surface-container-highest": "#2d3449",
+            "on-tertiary-fixed": "#121f00",
+            "surface-tint": "#adc6ff",
+            "primary-fixed-dim": "#adc6ff",
+            "on-secondary-fixed": "#002113",
+            "secondary": "#4edea3",
+            "primary-container": "#4d8eff",
+            "outline": "#8c909f",
+            "surface-dim": "#0b1326",
+            "surface-container-high": "#222a3d",
+            "surface-container-low": "#131b2e",
+            "tertiary-fixed-dim": "#98da27",
+            "primary": "#adc6ff",
+            "secondary-container": "#00a572",
+            "outline-variant": "#424754",
+            "tertiary": "#98da27",
+            "inverse-surface": "#dae2fd",
+            "surface-container-lowest": "#060e20",
+            "secondary-fixed": "#6ffbbe",
+            "inverse-primary": "#005ac2",
+            "inverse-on-surface": "#283044",
+            "surface-bright": "#31394d",
+            "on-primary-fixed-variant": "#004395",
+            "on-tertiary": "#213600",
+            "on-primary-container": "#00285d",
+            "surface": "#0b1326",
+            "surface-container": "#171f33",
+            "error": "#ffb4ab",
+            "surface-variant": "#2d3449",
+            "on-surface-variant": "#c2c6d6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "space-xl": "3rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "label-md": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["Inter"],
+            "label-sm": ["JetBrains Mono"],
+            "body-sm": ["Inter"],
+            "headline-lg": ["Inter"],
+            "title-lg": ["Inter"],
+            "headline-md": ["Inter"],
+            "label-lg": ["JetBrains Mono"],
+            "headline-md-mobile": ["Inter"]
+          },
+          "fontSize": {
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- 1. Top Nav Pill -->
+<header class="px-6">
+<nav class="rounded-full max-w-6xl mx-auto mt-6 border border-outline-variant dark:border-outline-variant bg-surface-container dark:bg-surface-container">
+<div class="flex justify-between items-center w-full max-w-6xl mx-auto px-6 py-3">
+<a class="text-title-lg font-title-lg text-on-surface dark:text-on-surface tracking-tight min-h-[44px] flex items-center" href="#">
+          dragon-tui
+        </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-all duration-200 min-h-[44px] flex items-center" href="#">
+            Volver al portafolio
+          </a>
+<a class="font-label-md text-label-md text-primary dark:text-primary border-b-2 border-primary dark:border-primary pb-1 transition-all duration-200 min-h-[44px] flex items-center" href="#">
+            Proyectos
+          </a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-all duration-200 min-h-[44px] flex items-center" href="#">
+            Contacto
+          </a>
+</div>
+<a class="inline-flex items-center justify-center px-5 py-2 rounded-full bg-surface-container-high border border-outline-variant font-label-md text-label-md text-primary dark:text-primary hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high active:scale-95 transition-all duration-200 min-h-[44px]" href="#repositorio">
+          Repositorio
+        </a>
+</div>
+</nav>
+</header>
+<main class="max-w-[1100px] mx-auto px-6 pt-10 pb-20 space-y-12">
+<!-- Back link -->
+<div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 min-h-[44px] pr-3" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span>Volver a proyectos</span>
+</a>
+</div>
+<!-- 2. Hero -->
+<section class="space-y-6 pb-8 border-b border-outline-variant">
+<div class="flex flex-wrap items-center gap-3">
+<span class="font-label-md text-label-md text-secondary bg-surface-container border border-outline-variant px-3 py-1.5 rounded-full">
+          HERRAMIENTA CLI · RUST · ALPHA
+        </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">
+        dragon-tui
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+        Interfaz de terminal en Rust con Ratatui para orquestar múltiples agentes de IA desde una única pantalla.
+      </p>
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container border border-outline-variant px-3 py-1 rounded-full">Rust</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container border border-outline-variant px-3 py-1 rounded-full">Ratatui</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container border border-outline-variant px-3 py-1 rounded-full">Tokio</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container border border-outline-variant px-3 py-1 rounded-full">Async</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container border border-outline-variant px-3 py-1 rounded-full">TUI</span>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 min-h-[44px]" href="#" id="repositorio">
+<span class="material-symbols-outlined text-[20px]" data-icon="code">code</span>
+<span>Ver repositorio</span>
+</a>
+</div>
+</section>
+<!-- 3. Problema y Objetivo -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<article class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-3">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="report_problem">report_problem</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Problema</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Ejecutar múltiples agentes de IA en paralelo suele requerir varias pestañas de terminal, sesiones de tmux fragmentadas o interfaces web pesadas. Esto dificulta la supervisión en tiempo real, el control de errores y la comparación de salidas entre procesos concurrentes.
+        </p>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-3">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[20px]" data-icon="flag">flag</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Objetivo</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Centralizar la ejecución, monitoreo y cancelación de agentes en una interfaz de terminal ligera y determinista. El sistema prioriza latencia mínima, uso reducido de memoria y navegación completa por teclado sin abandonar el entorno CLI.
+        </p>
+</article>
+</section>
+<!-- 4. Cómo funciona -->
+<section class="space-y-6">
+<div class="space-y-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Cómo funciona</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+          La aplicación desacopla la captura de instrucciones del procesamiento concurrente y del renderizado en pantalla mediante canales asíncronos acotados.
+        </p>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+<!-- Step 1 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col justify-between space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary">PASO 01</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant" data-icon="terminal">terminal</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">1. Entrada de tareas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              El usuario define prompts, parámetros de modelo y límites de tiempo desde la barra de comandos o un archivo de configuración local.
+            </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col justify-between space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-secondary">PASO 02</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant" data-icon="hub">hub</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">2. Orquestación asíncrona de agentes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tokio gestiona los subprocesos y flujos de salida estándar de cada agente de forma aislada, enviando eventos estructurados al estado central.
+            </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col justify-between space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-tertiary">PASO 03</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant" data-icon="view_quilt">view_quilt</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">3. Vista unificada en terminal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Ratatui dibuja paneles divididos con estado de ejecución, registros en vivo y métricas de latencia sin bloquear la entrada del teclado.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Cómo se hizo -->
+<section class="space-y-6">
+<h2 class="font-headline-md text-headline-md text-on-surface">Cómo se hizo</h2>
+<div class="bg-surface-container border border-outline-variant rounded-lg divide-y divide-outline-variant">
+<div class="p-6 space-y-2">
+<div class="flex items-center justify-between gap-4">
+<h3 class="font-title-lg text-title-lg text-on-surface">Arquitectura asíncrona con Tokio</h3>
+<span class="font-label-md text-label-md text-primary bg-surface-container-high px-2.5 py-1 rounded-full border border-outline-variant">Concurrencia</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Se implementó un bucle de eventos basado en <code class="font-label-md text-label-md text-on-surface">tokio::select!</code> para multiplexar señales de teclado, temporizadores de refresco y mensajes provenientes de canales MPSC. Esto evita bloqueos en la interfaz incluso cuando un agente genera grandes volúmenes de salida.
+          </p>
+</div>
+<div class="p-6 space-y-2">
+<div class="flex items-center justify-between gap-4">
+<h3 class="font-title-lg text-title-lg text-on-surface">Renderizado inmediato con Ratatui</h3>
+<span class="font-label-md text-label-md text-secondary bg-surface-container-high px-2.5 py-1 rounded-full border border-outline-variant">Interfaz TUI</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            La interfaz utiliza widgets compuestos en modo inmediato con cálculo de restricciones proporcionales. El estado de desplazamiento y foco se mantiene inmutable por cuadro, reduciendo parpadeos y facilitando la depuración visual.
+          </p>
+</div>
+<div class="p-6 space-y-2">
+<div class="flex items-center justify-between gap-4">
+<h3 class="font-title-lg text-title-lg text-on-surface">Aislamiento de procesos y manejo de errores</h3>
+<span class="font-label-md text-label-md text-tertiary bg-surface-container-high px-2.5 py-1 rounded-full border border-outline-variant">Resiliencia</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Cada agente corre en su propio proceso hijo con captura independiente de <code class="font-label-md text-label-md text-on-surface">stdout</code> y <code class="font-label-md text-label-md text-on-surface">stderr</code>. Si un agente falla o excede el tiempo límite, el supervisor lo marca como detenido sin comprometer el resto de la sesión.
+          </p>
+</div>
+</div>
+</section>
+<!-- 6. Historial de commits -->
+<section class="space-y-6">
+<div class="space-y-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Historial de commits</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Registro de actividad del repositorio durante la fase inicial de desarrollo Alpha.
+        </p>
+</div>
+<!-- 3 Stat Tiles -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">TOTAL DE COMMITS</p>
+<p class="font-headline-md text-headline-md text-tertiary tabular-nums">42</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">PRIMER COMMIT</p>
+<p class="font-headline-md text-headline-md text-on-surface font-label-lg tabular-nums">2025-01-12</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">ÚLTIMO COMMIT</p>
+<p class="font-headline-md text-headline-md text-secondary font-label-lg tabular-nums">2025-02-18</p>
+</div>
+</div>
+<!-- Bar chart + Breakdown -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Bar Chart: Commits por día -->
+<div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-lg p-6 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="font-title-lg text-title-lg text-on-surface">Commits por día</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Últimos 14 días activos</span>
+</div>
+<div class="h-44 flex items-end justify-between gap-2 pt-4 border-b border-outline-variant pb-2">
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 35%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 60%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 25%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 85%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 50%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 40%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 100%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 70%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 30%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 55%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 45%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 75%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-lg" style="height: 20%"></div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-secondary rounded-t-lg" style="height: 65%"></div>
+</div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>2025-01-12</span>
+<span>2025-02-18</span>
+</div>
+</div>
+<!-- Breakdown by commit type -->
+<div class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-lg p-6 space-y-4">
+<h3 class="font-title-lg text-title-lg text-on-surface">Distribución por tipo</h3>
+<div class="space-y-3">
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-primary">feat</span>
+<span class="text-on-surface-variant tabular-nums">18 (43%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 43%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-secondary">fix</span>
+<span class="text-on-surface-variant tabular-nums">11 (26%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 26%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-tertiary">test</span>
+<span class="text-on-surface-variant tabular-nums">6 (14%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 14%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface">docs</span>
+<span class="text-on-surface-variant tabular-nums">4 (10%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 10%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">chore</span>
+<span class="text-on-surface-variant tabular-nums">3 (7%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full" style="width: 7%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Scrollable Timeline of Commits -->
+<div class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden">
+<div class="px-6 py-4 border-b border-outline-variant flex items-center justify-between bg-surface-container-low">
+<h3 class="font-title-lg text-title-lg text-on-surface">Línea de tiempo reciente</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Desplázate para ver más</span>
+</div>
+<div class="max-h-72 overflow-y-auto divide-y divide-outline-variant">
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-02-18</span>
+<span class="font-label-md text-label-md text-primary bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">f8a21c9</span>
+<span class="font-body-sm text-body-sm text-on-surface">feat(ui): añadir barra de estado con uso de memoria por agente</span>
+</div>
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-02-16</span>
+<span class="font-label-md text-label-md text-secondary bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">c4d19e2</span>
+<span class="font-body-sm text-body-sm text-on-surface">fix(runner): evitar bloqueo al cerrar subprocesos con SIGTERM</span>
+</div>
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-02-14</span>
+<span class="font-label-md text-label-md text-tertiary bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">9b7e301</span>
+<span class="font-body-sm text-body-sm text-on-surface">test(orchestrator): pruebas de integración para cola de tareas concurrentes</span>
+</div>
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-02-10</span>
+<span class="font-label-md text-label-md text-primary bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">a1b2c3d</span>
+<span class="font-body-sm text-body-sm text-on-surface">feat(tui): soporte para navegación por pestañas con atajos Vim</span>
+</div>
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-02-05</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">7e44a10</span>
+<span class="font-body-sm text-body-sm text-on-surface">docs(readme): documentar estructura del archivo de configuración TOML</span>
+</div>
+<div class="px-6 py-3.5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums shrink-0">2025-01-12</span>
+<span class="font-label-md text-label-md text-primary bg-surface-container-high px-2 py-0.5 rounded border border-outline-variant w-fit shrink-0">0d91f44</span>
+<span class="font-body-sm text-body-sm text-on-surface">chore(init): estructura inicial del crate y dependencias base con Ratatui</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Conclusiones -->
+<section class="space-y-6">
+<h2 class="font-headline-md text-headline-md text-on-surface">Conclusiones</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<article class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Aprendizajes técnicos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Separar estrictamente el estado de la interfaz del ciclo de vida de los subprocesos simplificó el manejo de errores y permitió mantener una tasa de refresco estable en terminal.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Limitaciones actuales en fase Alpha</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Actualmente solo soporta agentes locales ejecutables vía CLI y carece de persistencia automática de historiales entre sesiones cerradas.
+          </p>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-lg p-6 space-y-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Próximos pasos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Incorporar exportación de sesiones a Markdown, soporte para adaptadores HTTP remotos y perfiles de configuración reutilizables por proyecto.
+          </p>
+</article>
+</div>
+</section>
+<!-- 8. Previous / Next project navigation -->
+<section class="pt-6 border-t border-outline-variant flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-4">
+<a class="group flex items-center gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-200 min-h-[44px]" href="#">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-primary" data-icon="arrow_back">arrow_back</span>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Proyecto anterior</span>
+<span class="block font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">pulse-metrics</span>
+</div>
+</a>
+<a class="group flex items-center justify-end gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-200 min-h-[44px] text-right" href="#">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Siguiente proyecto</span>
+<span class="block font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">vault-sync</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-primary" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="docked full-width bottom-0 border-t border-outline-variant dark:border-outline-variant bg-surface dark:bg-surface">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-6xl mx-auto px-6 py-8 gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        © 2025 Portafolio de Ingeniería. Todos los derechos reservados.
+      </p>
+<div class="flex items-center gap-6">
+<a class="font-label-md text-label-md text-primary dark:text-primary hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 min-h-[44px] flex items-center" href="#">
+          Proyectos
+        </a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 min-h-[44px] flex items-center" href="#">
+          Sobre mí
+        </a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200 min-h-[44px] flex items-center" href="#">
+          Contacto
+        </a>
+</div>
+</div>
+</footer>
+</body></html>
