@@ -41,4 +41,4 @@ id|slug|state|role|commit|commit_url
 037|project-pages-content|ENDED|frontend|250dd47|https://github.com/hectorrdez/portfolio/commit/250dd47
 038|project-pages-seo|ENDED|frontend|5893811|https://github.com/hectorrdez/portfolio/commit/5893811
 039|project-content-review|ENDED|frontend|9b4a855|https://github.com/hectorrdez/portfolio/commit/9b4a855
-040|favicon-logo|ENDED|frontend
+040|favicon-logo|ENDED|frontend|9e569f3|https://github.com/hectorrdez/portfolio/commit/9e569f3
