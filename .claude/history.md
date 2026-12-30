@@ -37,7 +37,7 @@ id|slug|state|role|commit|commit_url
 033|commit-history-data|ENDED|frontend|a87a206|https://github.com/hectorrdez/portfolio/commit/a87a206
 034|stitch-project-page-design|ENDED|frontend|ac2ae92|https://github.com/hectorrdez/portfolio/commit/ac2ae92
 035|project-page-route|ENDED|frontend|fa2d66e|https://github.com/hectorrdez/portfolio/commit/fa2d66e
-036|commit-history-graph|ENDED|frontend|11d7d63|https://github.com/hectorrdez/portfolio/commit/11d7d63
-037|project-pages-content|ENDED|frontend|25e52df|https://github.com/hectorrdez/portfolio/commit/25e52df
-038|project-pages-seo|ENDED|frontend|76e22be|https://github.com/hectorrdez/portfolio/commit/76e22be
-039|project-content-review|ENDED|frontend
+036|commit-history-graph|ENDED|frontend|c4857ea|https://github.com/hectorrdez/portfolio/commit/c4857ea
+037|project-pages-content|ENDED|frontend|250dd47|https://github.com/hectorrdez/portfolio/commit/250dd47
+038|project-pages-seo|ENDED|frontend|5893811|https://github.com/hectorrdez/portfolio/commit/5893811
+039|project-content-review|ENDED|frontend|9b4a855|https://github.com/hectorrdez/portfolio/commit/9b4a855
