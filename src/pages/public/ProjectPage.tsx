@@ -1,4 +1,5 @@
 import Card from "@components/cards/Card";
+import CommitHistory from "@components/history/CommitHistory";
 import { CATEGORY_LABELS } from "@components/sections/projectCategories";
 import Page from "@layouts/Page";
 import StringUtils from "@utils/StringUtils";
@@ -11,8 +12,13 @@ import { PROJECTS_DATA, type ProjectData } from "../../data/projects.data";
 // with focus on the main content, so keyboard and screen-reader users land on it.
 function useEnterFocus(key: string) {
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    toTop();
     document.getElementById("main-content")?.focus({ preventScroll: true });
+    // A smooth scroll still running from the previous page (e.g. Tab focusing a
+    // card) can move the window one more step after the jump: repeat it next frame.
+    const frame = requestAnimationFrame(toTop);
+    return () => cancelAnimationFrame(frame);
   }, [key]);
 }
 
@@ -158,6 +164,8 @@ function ProjectContent({ project }: { project: ProjectData }) {
           </Card>
         </section>
       )}
+
+      <CommitHistory key={project.slug} slug={project.slug} />
 
       {showConclusiones && (
         <section className="flex flex-col gap-6">
