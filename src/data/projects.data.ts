@@ -1,3 +1,5 @@
+import { PROJECT_CONTENT } from './projectContent';
+
 export const PROJECT_CATEGORIES = [
   'ia',
   'web',
@@ -39,7 +41,7 @@ export interface ProjectData {
 
 const GITHUB_BASE = 'https://github.com/hectorrdez';
 
-export const PROJECTS_DATA: ProjectData[] = [
+const PROJECTS_BASE: ProjectData[] = [
   // ---------- Públicos (con enlace a GitHub) ----------
   {
     slug: 'portfolio',
@@ -313,11 +315,11 @@ export const PROJECTS_DATA: ProjectData[] = [
     demoUrl: 'https://prueba-nazaret.hectorrdez.es',
     caseStudy: {
       problema:
-        'El grupo scout necesitaba una web que diera a conocer sus valores educativos y organizara la logística de sus secciones por edad.',
+        'El grupo scout necesitaba una web que diera a conocer sus valores educativos, sus secciones por edad y cómo unirse.',
       solucion:
-        'Un sitio web que organiza la información de cada sección por edad y centraliza reuniones, campamentos y proyectos de servicio comunitario.',
+        'Un sitio web informativo que presenta cada sección por edad, las actividades del grupo y las vías de contacto.',
       resultado:
-        'Reuniones, campamentos y proyectos de servicio del grupo consultables desde un único sitio.',
+        'La información del grupo, sus secciones y sus actividades se puede consultar desde un único sitio.',
     },
   },
   {
@@ -331,11 +333,11 @@ export const PROJECTS_DATA: ProjectData[] = [
     demoUrl: 'https://nexo.hectorrdez.es',
     caseStudy: {
       problema:
-        'Hacía falta una plataforma institucional que hiciera transparente la gestión pública y abriera la participación ciudadana.',
+        'Hacía falta una propuesta de plataforma institucional que explicara con claridad la gestión pública y la participación ciudadana.',
       solucion:
-        'Un portal de auditoría pública en tiempo real, un programa de gobierno por tareas medibles y un módulo de reclutamiento técnico con currículum ciego.',
+        'Un portal con programa de gobierno por tareas medibles, paneles de transparencia con datos de ejemplo y un módulo de currículum ciego aún no habilitado.',
       resultado:
-        'Auditoría pública y seguimiento del programa de gobierno accesibles para la ciudadanía desde un mismo portal.',
+        'El programa se puede consultar desde la web y las funciones simuladas o pendientes aparecen señaladas.',
     },
   },
   {
@@ -356,3 +358,9 @@ export const PROJECTS_DATA: ProjectData[] = [
     },
   },
 ];
+
+/** Catálogo completo: datos base más el contenido de cada subpágina. */
+export const PROJECTS_DATA: ProjectData[] = PROJECTS_BASE.map((project) => ({
+  ...project,
+  ...PROJECT_CONTENT[project.slug],
+}));

@@ -1,5 +1,17 @@
 import { expect, test, type Page } from "@playwright/test";
 
+async function expectCaseStudySections(page: Page) {
+  const main = page.getByRole("main");
+  for (const name of ["Problema", "Objetivo", "Cómo funciona", "Cómo se hizo"]) {
+    await expect(main.getByRole("heading", { name, exact: true })).toBeVisible();
+  }
+  await expect(page.getByRole("heading", {
+    name: "Conclusiones",
+    exact: true,
+    includeHidden: true,
+  })).toHaveCount(0);
+}
+
 async function expectProjectEntry(page: Page, slug: string, title: string) {
   await expect(page).toHaveURL(`/proyectos/${slug}`);
   const main = page.locator("main#main-content");
@@ -34,16 +46,12 @@ test("keyboard users can open a project card and return to the projects section"
   await expect(projects).toBeInViewport();
 });
 
-test("EduGreen loads directly with one H1 and omits sections without content", async ({ page }) => {
+test("EduGreen loads directly with one H1 and omits unapproved conclusions", async ({ page }) => {
   await page.goto("/proyectos/edugreen");
   await expectProjectEntry(page, "edugreen", "EduGreen");
   await expect(page.getByRole("heading", { level: 1, includeHidden: true })).toHaveCount(1);
 
-  const main = page.getByRole("main");
-  await expect(main.getByRole("heading", {
-    name: /^(Problema|Cómo funciona)$/,
-    includeHidden: true,
-  })).toHaveCount(0);
+  await expectCaseStudySections(page);
 });
 
 for (const { name, section } of [
@@ -91,9 +99,8 @@ test("private project shows its case study without a repository link", async ({ 
   const main = page.getByRole("main");
   await expect(main.getByText("Repositorio privado", { exact: true })).toBeVisible();
   await expect(main.getByRole("link", { name: /^Ver repositorio\b/, includeHidden: true })).toHaveCount(0);
-  for (const name of ["Problema", "Cómo funciona", "Resultado"]) {
-    await expect(main.getByRole("heading", { name, exact: true })).toBeVisible();
-  }
+  await expectCaseStudySections(page);
+  await expect(main.getByRole("heading", { name: "Resultado", exact: true })).toBeVisible();
 });
 
 test("public project exposes its repository link", async ({ page }) => {

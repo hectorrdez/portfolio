@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { isIP } from 'node:net';
 import { PROJECTS_DATA, PROJECT_CATEGORIES } from '../../src/data/projects.data';
 
 test('project data satisfies the catalogue requirements', () => {
@@ -7,6 +8,14 @@ test('project data satisfies the catalogue requirements', () => {
 
   for (const project of PROJECTS_DATA) {
     expect(PROJECT_CATEGORIES, project.slug).toContain(project.categoria);
+
+    for (const field of ['problema', 'objetivo'] as const) {
+      expect(project[field]?.trim(), `${project.slug}: ${field}`).toBeTruthy();
+    }
+    for (const field of ['comoFunciona', 'comoSeHizo'] as const) {
+      expect(project[field]?.length ?? 0, `${project.slug}: ${field}`).toBeGreaterThan(0);
+    }
+    expect(project.conclusionesAprobadas, project.slug).not.toBe(true);
 
     for (const { url } of project.extraRepos ?? []) {
       expect(url, project.slug).toMatch(/^https:\/\/github\.com\/hectorrdez\//);
@@ -25,6 +34,11 @@ test('project data satisfies the catalogue requirements', () => {
     expect(text, project.slug).not.toMatch(/api[_-]?key|password|bearer|secret|\btoken\s*[:=]/i);
     expect(text, project.slug).not.toMatch(/DXC/i);
     expect(text, project.slug).not.toMatch(/http:\/\//i);
+    if (project.repoUrl === undefined) {
+      expect(text, project.slug).not.toMatch(/\.env/i);
+      const addresses = text.match(/\b(?:\d{1,3}\.){3}\d{1,3}\b|(?=[a-f\d:.]*:)[a-f\d:.]+/gi) ?? [];
+      expect(addresses.filter((address) => isIP(address) !== 0), project.slug).toEqual([]);
+    }
   }
 
   for (const category of ['ia', 'testing'] as const) {
