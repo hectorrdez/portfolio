@@ -24,7 +24,17 @@ export interface ProjectData {
   repoUrl?: string;
   /** Repositorios públicos adicionales cuando el proyecto tiene más de uno. */
   extraRepos?: { label: string; url: string }[];
+  /** Enlace a la aplicación desplegada. */
+  demoUrl?: string;
   caseStudy?: ProjectCaseStudy;
+  /** Campos de la subpágina; si faltan, se usa caseStudy como respaldo. */
+  problema?: string;
+  objetivo?: string;
+  comoFunciona?: { titulo: string; texto: string }[];
+  comoSeHizo?: { titulo: string; etiqueta: string; texto: string }[];
+  conclusiones?: { titulo: string; texto: string }[];
+  /** Las conclusiones solo se muestran tras aprobación del usuario. */
+  conclusionesAprobadas?: boolean;
 }
 
 const GITHUB_BASE = 'https://github.com/hectorrdez';
@@ -290,6 +300,42 @@ export const PROJECTS_DATA: ProjectData[] = [
         'Una API en Express que se comunica con el servidor por RCON, una web que muestra jugadores, tiempos y eventos, y repositorios de pruebas de API y end-to-end.',
       resultado:
         'El estado del servidor se consulta desde la web y sus reglas de tiempo se aplican desde un backend propio.',
+    },
+  },
+  {
+    slug: 'nazaret336',
+    titulo: 'Nazaret336',
+    resumen:
+      'Sitio web del Grupo Scout Nazaret 336 (San Vicente del Raspeig, Alicante): promueve sus valores educativos, organiza la logística de sus secciones por edad y centraliza reuniones, campamentos y proyectos de servicio comunitario.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    categoria: 'web',
+    destacado: false,
+    demoUrl: 'https://prueba-nazaret.hectorrdez.es',
+    caseStudy: {
+      problema:
+        'El grupo scout necesitaba una web que diera a conocer sus valores educativos y organizara la logística de sus secciones por edad.',
+      solucion:
+        'Un sitio web que organiza la información de cada sección por edad y centraliza reuniones, campamentos y proyectos de servicio comunitario.',
+      resultado:
+        'Reuniones, campamentos y proyectos de servicio del grupo consultables desde un único sitio.',
+    },
+  },
+  {
+    slug: 'nexo',
+    titulo: 'Nexo',
+    resumen:
+      'Plataforma institucional de transparencia y participación ciudadana: portal de auditoría pública en tiempo real, programa de gobierno por tareas medibles y un módulo de reclutamiento técnico con currículum ciego.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Zustand'],
+    categoria: 'web',
+    destacado: false,
+    demoUrl: 'https://nexo.hectorrdez.es',
+    caseStudy: {
+      problema:
+        'Hacía falta una plataforma institucional que hiciera transparente la gestión pública y abriera la participación ciudadana.',
+      solucion:
+        'Un portal de auditoría pública en tiempo real, un programa de gobierno por tareas medibles y un módulo de reclutamiento técnico con currículum ciego.',
+      resultado:
+        'Auditoría pública y seguimiento del programa de gobierno accesibles para la ciudadanía desde un mismo portal.',
     },
   },
   {

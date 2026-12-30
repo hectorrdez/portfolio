@@ -1,8 +1,9 @@
 import Card from "@components/cards/Card";
 import StringUtils from "@utils/StringUtils";
 import { useScrollReveal } from "@utils/useScrollReveal";
-import { Bot, FolderGit2, Globe, type LucideIcon } from "lucide-react";
+import { ArrowRight, Bot, FolderGit2, Globe, type LucideIcon } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   PROJECT_CATEGORIES,
   PROJECTS_DATA,
@@ -23,6 +24,8 @@ type ProjectLink = {
 };
 
 type ProjectDef = {
+  /** Slug de la subpágina /proyectos/:slug (projects.data.ts). */
+  slug: string;
   name: string;
   category: string;
   filter: ProjectCategory;
@@ -34,6 +37,7 @@ type ProjectDef = {
 
 const PROJECTS: ProjectDef[] = [
   {
+    slug: "nazaret336",
     name: "Nazaret336",
     category: "Web Comunitaria",
     filter: "web",
@@ -54,6 +58,7 @@ const PROJECTS: ProjectDef[] = [
     ],
   },
   {
+    slug: "nexo",
     name: "Nexo",
     category: "Plataforma Ciudadana",
     filter: "web",
@@ -74,6 +79,7 @@ const PROJECTS: ProjectDef[] = [
     ],
   },
   {
+    slug: "mambo-bot-v2",
     name: "Mambo Bot",
     category: "Audio & Automatización",
     filter: "herramientas",
@@ -90,6 +96,7 @@ const PROJECTS: ProjectDef[] = [
     ],
   },
   {
+    slug: "edugreen",
     name: "EduGreen",
     category: "TFC · Sostenibilidad",
     filter: "web",
@@ -117,7 +124,12 @@ const PROJECTS: ProjectDef[] = [
 ];
 
 // Entries from projects.data.ts already represented by a rich card above.
-const SLUGS_ALREADY_SHOWN = new Set(["mambo-bot-v2", "edugreen"]);
+const SLUGS_ALREADY_SHOWN = new Set([
+  "mambo-bot-v2",
+  "edugreen",
+  "nazaret336",
+  "nexo",
+]);
 
 type Entry =
   | { kind: "rich"; key: string; categoria: ProjectCategory; destacado: boolean; project: ProjectDef }
@@ -257,6 +269,14 @@ function ProjectCard({ project, index }: ProjectCardProps) {
             ))}
           </div>
           <div className="flex flex-wrap gap-2 pt-1">
+            <Link
+              to={`/proyectos/${project.slug}`}
+              aria-label={`Ver proyecto: ${project.name}`}
+              className="flex items-center gap-1.5 font-mono text-code-md text-on-primary-container bg-primary-container rounded-lg px-3 py-1.5 min-h-11 hover:bg-primary-container/90 transition-colors duration-200"
+            >
+              Ver proyecto
+              <ArrowRight size={16} aria-hidden />
+            </Link>
             {project.links.map((link) => (
               <a
                 key={link.href}

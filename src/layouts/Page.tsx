@@ -10,7 +10,8 @@ type PageProps = {
 };
 
 export default function Page({ children, className = "" }: PageProps) {
-  const newClassName = StringUtils.JoinClassName("min-h-screen", className);
+  // main solo recibe foco por programa (no es interactivo): sin anillo alrededor de toda la página.
+  const newClassName = StringUtils.JoinClassName("min-h-screen focus:outline-none", className);
   return (
     <>
       <Background />
@@ -21,7 +22,7 @@ export default function Page({ children, className = "" }: PageProps) {
         Saltar al contenido principal
       </a>
       <Header />
-      <main id="main-content" className={newClassName}>
+      <main id="main-content" tabIndex={-1} className={newClassName}>
         {children}
       </main>
       <Footer />

@@ -29,13 +29,19 @@ test("Control del hogar links to both public repositories", async ({ page }) => 
     .toHaveAttribute("href", "https://github.com/hectorrdez/home-control-backend");
 });
 
-test("new private project cards have no links", async ({ page }) => {
+test("new private project cards link only to their project pages", async ({ page }) => {
   await page.goto("/");
   const section = page.locator("section#proyectos");
-  for (const name of ["Jarvis Agent", "Servidor Minecraft Nazaret", "Custom Wallpaper"]) {
+  for (const [name, slug] of [
+    ["Jarvis Agent", "jarvis-agent"],
+    ["Servidor Minecraft Nazaret", "mc-nazaret"],
+    ["Custom Wallpaper", "custom-wallpaper"],
+  ]) {
     const card = section.getByRole("article", { name, exact: true });
     await expect(card).toBeVisible();
-    await expect(card.getByRole("link", { includeHidden: true })).toHaveCount(0);
+    await expect(card.getByRole("link", { includeHidden: true })).toHaveCount(1);
+    await expect(card.getByRole("link", { name: `Ver proyecto: ${name}`, exact: true }))
+      .toHaveAttribute("href", `/proyectos/${slug}`);
   }
 });
 
@@ -79,7 +85,7 @@ test("projects section lists 21 projects and preserves the original access links
   ).toHaveAttribute("href", "https://github.com/hectorrdez/edugreen-api");
 });
 
-test("EduGreen card has no live-app link, only repo links", async ({
+test("EduGreen card links to its project page and repositories without a live-app link", async ({
   page,
 }) => {
   await page.goto("/");
@@ -91,7 +97,9 @@ test("EduGreen card has no live-app link, only repo links", async ({
   await expect(
     eduGreenCard.getByRole("link", { name: /^Ver aplicación/ }),
   ).toHaveCount(0);
-  await expect(eduGreenCard.getByRole("link")).toHaveCount(2);
+  await expect(eduGreenCard.getByRole("link")).toHaveCount(3);
+  await expect(eduGreenCard.getByRole("link", { name: "Ver proyecto: EduGreen", exact: true }))
+    .toHaveAttribute("href", "/proyectos/edugreen");
 });
 
 test("project cards show real tech stacks, not the mockup's invented ones", async ({
@@ -159,22 +167,17 @@ test("category filters expose their state and show matching projects", async ({ 
   await expect(section.getByRole("article", { name: "Nazaret336" })).toBeVisible();
 });
 
-test("private project case study opens and closes with keyboard", async ({ page }) => {
+test("private case study card links only to its project page", async ({ page }) => {
   await page.goto("/");
-  const card = page.locator("#proyectos").getByRole("article", { name: "Dev harness y skills" });
+  const card = page.locator("section#proyectos").getByRole("article", {
+    name: "Dev harness y skills",
+    exact: true,
+  });
   await expect(card.getByText("Repositorio privado", { exact: true })).toBeVisible();
-  await expect(card.getByRole("link")).toHaveCount(0);
-  const button = card.getByRole("button", { name: "Ver caso de estudio" });
-  await expect(button).toHaveAttribute("aria-expanded", "false");
-  await button.focus();
-  await page.keyboard.press("Enter");
-  await expect(button).toHaveAttribute("aria-expanded", "true");
-  for (const name of ["Problema", "Solución", "Resultado"]) {
-    await expect(card.getByRole("heading", { name, exact: true })).toBeVisible();
-  }
-  await page.keyboard.press("Enter");
-  await expect(button).toHaveAttribute("aria-expanded", "false");
-  await expect(card.getByRole("heading", { name: "Problema" })).toBeHidden();
+  await expect(card.getByRole("link", { includeHidden: true })).toHaveCount(1);
+  await expect(card.getByRole("link", { name: "Ver proyecto: Dev harness y skills", exact: true }))
+    .toHaveAttribute("href", "/proyectos/dev-harness-skills");
+  await expect(card.getByRole("button", { name: "Ver caso de estudio", exact: true })).toHaveCount(0);
 });
 
 test("public project links to its repository", async ({ page }) => {

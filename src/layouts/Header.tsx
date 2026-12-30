@@ -1,3 +1,4 @@
+import SectionLink from "@components/controls/SectionLink";
 import ThemeToggle from "@components/controls/ThemeToggle";
 import Row from "@components/placing/Row";
 import StringUtils from "@utils/StringUtils";
@@ -8,8 +9,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 h-20 flex justify-center items-center w-full bg-surface/90 backdrop-blur-md border-b border-outline-variant">
       <Row className="items-center justify-between gap-3 px-4 sm:px-8 w-full">
-        <a
-          href="#home"
+        <SectionLink
+          id="home"
           aria-label="Héctor Rodríguez Tovar - Inicio"
           className="flex items-center gap-3 shrink-0 min-h-11 min-w-11"
         >
@@ -26,16 +27,16 @@ export default function Header() {
           <span className="hidden md:inline-block text-headline-sm text-on-surface">
             Héctor R. Tovar
           </span>
-        </a>
+        </SectionLink>
         <NavMenu />
         <Row className="items-center gap-3 flex-shrink-0">
           <ThemeToggle />
-          <a
-            href="#contacto"
+          <SectionLink
+            id="contacto"
             className="hidden sm:inline-flex items-center justify-center min-h-11 px-4 rounded-lg bg-primary-container text-on-primary-container text-headline-sm hover:bg-primary-container/90 transition-colors duration-200"
           >
             Contactar
-          </a>
+          </SectionLink>
         </Row>
       </Row>
     </header>
@@ -52,9 +53,9 @@ function NavMenu() {
       className="flex items-center gap-1 p-1 bg-surface-container-lowest rounded-xl min-w-0 overflow-x-auto"
     >
       {links.map((section) => (
-        <a
+        <SectionLink
           key={section.id}
-          href={`#${section.id}`}
+          id={section.id}
           aria-current={active === section.id ? "true" : undefined}
           className={StringUtils.JoinClassName(
             "px-3 py-2 rounded-lg font-mono text-code-md whitespace-nowrap transition-colors duration-200",
@@ -64,7 +65,7 @@ function NavMenu() {
           )}
         >
           {section.label}
-        </a>
+        </SectionLink>
       ))}
     </nav>
   );

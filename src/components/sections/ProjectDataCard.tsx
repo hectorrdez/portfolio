@@ -1,8 +1,8 @@
 import Card from "@components/cards/Card";
 import StringUtils from "@utils/StringUtils";
 import { useScrollReveal } from "@utils/useScrollReveal";
-import { ExternalLink } from "lucide-react";
-import { useState } from "react";
+import { ArrowRight, ExternalLink } from "lucide-react";
+import { Link } from "react-router-dom";
 import type { ProjectData } from "../../data/projects.data";
 import { CATEGORY_LABELS } from "./projectCategories";
 
@@ -13,9 +13,6 @@ type ProjectDataCardProps = {
 
 export default function ProjectDataCard({ project, index }: ProjectDataCardProps) {
   const { ref, visible } = useScrollReveal<HTMLElement>();
-  const [caseOpen, setCaseOpen] = useState(false);
-  const caseStudy = project.caseStudy;
-  const panelId = `caso-estudio-${project.slug}`;
 
   return (
     <article
@@ -48,6 +45,14 @@ export default function ProjectDataCard({ project, index }: ProjectDataCardProps
           ))}
         </ul>
         <div className="flex flex-wrap items-center gap-2 pt-1">
+          <Link
+            to={`/proyectos/${project.slug}`}
+            aria-label={`Ver proyecto: ${project.titulo}`}
+            className="flex items-center gap-1.5 font-mono text-code-md text-on-primary-container bg-primary-container rounded-lg px-3 py-1.5 min-h-11 hover:bg-primary-container/90 transition-colors duration-200"
+          >
+            Ver proyecto
+            <ArrowRight size={16} aria-hidden />
+          </Link>
           {project.repoUrl ? (
             <a
               href={project.repoUrl}
@@ -75,48 +80,7 @@ export default function ProjectDataCard({ project, index }: ProjectDataCardProps
               {`${repo.label}: ${project.titulo}`}
             </a>
           ))}
-          {caseStudy && (
-            <button
-              type="button"
-              aria-expanded={caseOpen}
-              aria-controls={panelId}
-              onClick={() => setCaseOpen((open) => !open)}
-              className="font-mono text-code-md text-on-surface bg-surface-container-high border border-outline-variant rounded-lg px-3 py-1.5 min-h-11 hover:bg-surface-container-highest transition-colors duration-200"
-            >
-              Ver caso de estudio
-            </button>
-          )}
         </div>
-        {caseStudy && (
-          <div id={panelId} hidden={!caseOpen} className="border-t border-outline-variant pt-3">
-            <div className="flex flex-col gap-3">
-              <div className="flex flex-col gap-1">
-                <h4 className="font-mono text-code-sm uppercase tracking-widest text-primary">
-                  Problema
-                </h4>
-                <p className="text-body-md text-on-surface-variant">
-                  {caseStudy.problema}
-                </p>
-              </div>
-              <div className="flex flex-col gap-1">
-                <h4 className="font-mono text-code-sm uppercase tracking-widest text-primary">
-                  Solución
-                </h4>
-                <p className="text-body-md text-on-surface-variant">
-                  {caseStudy.solucion}
-                </p>
-              </div>
-              <div className="flex flex-col gap-1">
-                <h4 className="font-mono text-code-sm uppercase tracking-widest text-primary">
-                  Resultado
-                </h4>
-                <p className="text-body-md text-on-surface-variant">
-                  {caseStudy.resultado}
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
       </Card>
     </article>
   );
