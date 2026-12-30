@@ -3,6 +3,7 @@ import CommitHistory from "@components/history/CommitHistory";
 import { CATEGORY_LABELS } from "@components/sections/projectCategories";
 import Page from "@layouts/Page";
 import StringUtils from "@utils/StringUtils";
+import { usePageMeta } from "@utils/usePageMeta";
 import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
@@ -26,6 +27,19 @@ export default function ProjectPage() {
   const { slug = "" } = useParams();
   const project = PROJECTS_DATA.find((item) => item.slug === slug);
   useEnterFocus(slug);
+  usePageMeta(
+    project
+      ? {
+          title: `${project.titulo} — Héctor Rodríguez Tovar`,
+          socialTitle: `${project.titulo} — Héctor Rodríguez Tovar`,
+          description: project.resumen,
+          url: `https://hectorrdez.es/proyectos/${project.slug}`,
+        }
+      : {
+          title: "Proyecto no encontrado — Héctor Rodríguez Tovar",
+          noindex: true,
+        },
+  );
 
   return (
     <Page>
